@@ -1,0 +1,30 @@
+{
+  "screenKey": "color-pack-detail",
+  "name": "Chi tiết Gói màu (Color Pack Detail)",
+  "projectId": "14442525602878752029",
+  "artboards": [
+    {
+      "state": "preview-not-downloaded",
+      "screenId": "5a0cd48a9f3e4f30a1165e1eeb8495df",
+      "resourceName": "projects/14442525602878752029/screens/5a0cd48a9f3e4f30a1165e1eeb8495df",
+      "title": "07A. VibeStudio - Chi tiết Gói màu & Trượt so sánh",
+      "width": 780,
+      "height": 1840,
+      "htmlFile": "projects/14442525602878752029/files/6496958087813611523",
+      "screenshotFile": "projects/14442525602878752029/files/13755752792307906941"
+    },
+    {
+      "state": "downloaded",
+      "screenId": "00baf1d662234d6d89db8cd3dd85df75",
+      "resourceName": "projects/14442525602878752029/screens/00baf1d662234d6d89db8cd3dd85df75",
+      "title": "07B. VibeStudio - Chi tiết Gói màu (Đã tải)",
+      "width": 780,
+      "height": 2640,
+      "htmlFile": "projects/14442525602878752029/files/9999030418298394588",
+      "screenshotFile": "projects/14442525602878752029/files/4606307719339018727"
+    }
+  ],
+  "dataFiles": [
+    "pack_details.json"
+  ]
+}

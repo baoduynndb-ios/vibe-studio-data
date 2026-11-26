@@ -1,0 +1,248 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "pack": {
+      "id": "saigon_vintage_presets",
+      "code": "#VN",
+      "name": "SAIGON VINTAGE",
+      "packType": "preset",
+      "source": "downloaded",
+      "version": 1,
+      "badge": "VIBE",
+      "cardColorHex": "#D8CFC0",
+      "coverFile": "cover.webp"
+    },
+    "presets": [
+      {
+        "id": "vn_01",
+        "code": "VN1",
+        "name": "GOLDEN ALLEY",
+        "category": "warm",
+        "lutFile": null,
+        "defaultIntensity": 1.0,
+        "adjustments": {
+          "exposure": 0.04,
+          "contrast": 0.1,
+          "saturation": 0.1,
+          "temperature": 0.12,
+          "tint": 0.02,
+          "vignette": 0.15
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              12
+            ],
+            [
+              64,
+              58
+            ],
+            [
+              192,
+              202
+            ],
+            [
+              255,
+              246
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              128,
+              134
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              16
+            ],
+            [
+              128,
+              122
+            ],
+            [
+              255,
+              238
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.2,
+          "fade": 0.05
+        }
+      },
+      {
+        "id": "vn_02",
+        "code": "VN2",
+        "name": "TUNGSTEN CAFE",
+        "category": "vintage",
+        "lutFile": null,
+        "defaultIntensity": 1.0,
+        "adjustments": {
+          "exposure": -0.05,
+          "contrast": 0.14,
+          "saturation": 0.06,
+          "temperature": 0.18,
+          "tint": 0.04,
+          "vignette": 0.2
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              16
+            ],
+            [
+              70,
+              62
+            ],
+            [
+              190,
+              198
+            ],
+            [
+              255,
+              242
+            ]
+          ],
+          "red": [
+            [
+              0,
+              6
+            ],
+            [
+              128,
+              136
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              128,
+              126
+            ],
+            [
+              255,
+              250
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              10
+            ],
+            [
+              128,
+              114
+            ],
+            [
+              255,
+              230
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.28,
+          "fade": 0.08
+        }
+      },
+      {
+        "id": "vn_08",
+        "code": "VN8",
+        "name": "QUIET MONO",
+        "category": "bw",
+        "lutFile": null,
+        "defaultIntensity": 1.0,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.24,
+          "saturation": -1.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.22
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              10
+            ],
+            [
+              72,
+              56
+            ],
+            [
+              184,
+              206
+            ],
+            [
+              255,
+              248
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.35,
+          "fade": 0.08
+        }
+      }
+    ]
+  }
+}

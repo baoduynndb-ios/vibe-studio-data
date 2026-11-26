@@ -1,0 +1,20 @@
+{
+  "screenKey": "home",
+  "name": "Editorial Home",
+  "projectId": "14442525602878752029",
+  "artboards": [
+    {
+      "state": "default",
+      "screenId": "e3857bf9fa714b788420cb3d07a8390c",
+      "resourceName": "projects/14442525602878752029/screens/e3857bf9fa714b788420cb3d07a8390c",
+      "title": "02. VibeStudio - Editorial Home (Soft Minimalist)",
+      "width": 2560,
+      "height": 2048,
+      "htmlFile": "projects/14442525602878752029/files/3302509415709880608",
+      "screenshotFile": "projects/14442525602878752029/files/6562036650723839934"
+    }
+  ],
+  "dataFiles": [
+    "featured_packages.json"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "recipes": [
+      {
+        "id": "rcp_saigon_warm_01",
+        "name": "SAIGON WARM",
+        "createdAt": "2026-11-11T14:20:00Z",
+        "thumbFile": "rcp_saigon_warm_01.jpg",
+        "preset": {
+          "packId": "saigon_vintage_presets",
+          "packCode": "#VN",
+          "packType": "preset",
+          "presetId": "vn_01",
+          "presetCode": "VN1",
+          "cardColorHex": "#D8CFC0",
+          "intensity": 0.8
+        },
+        "userAdjustments": {
+          "exposure": 0.08,
+          "brightness": 0.0,
+          "contrast": 0.05,
+          "saturation": 0.0,
+          "highlights": -0.05,
+          "shadows": 0.08,
+          "temperature": 0.06,
+          "tint": 0.0,
+          "fade": 0.05,
+          "vignette": 0.0,
+          "sharpen": 0.05
+        },
+        "userAnalog": {
+          "lightLeakId": "L3",
+          "lightLeakIntensity": 0.6,
+          "dustId": "D1",
+          "dustIntensity": 0.3,
+          "textureId": null,
+          "textureIntensity": 0.0,
+          "noise": 0.0,
+          "grain": 0.2,
+          "motionBlur": 0.0
+        },
+        "frame": {
+          "style": "PT2",
+          "borderScale": 0.5,
+          "bgColorHex": "#E8E5DC",
+          "showDateStamp": true,
+          "dateText": null,
+          "locationText": "",
+          "showExif": true
+        }
+      },
+      {
+        "id": "rcp_amber_sunset_02",
+        "name": "AMBER COAST",
+        "createdAt": "2026-11-24T09:10:00Z",
+        "thumbFile": "rcp_amber_sunset_02.jpg",
+        "preset": {
+          "packId": "amber_gold_400",
+          "packCode": "#AG",
+          "packType": "lut",
+          "presetId": "ag_04",
+          "presetCode": "AG4",
+          "cardColorHex": "#F8E387",
+          "intensity": 0.75
+        },
+        "userAdjustments": {
+          "exposure": 0.0,
+          "brightness": 0.0,
+          "contrast": 0.04,
+          "saturation": 0.05,
+          "highlights": 0.0,
+          "shadows": 0.0,
+          "temperature": 0.08,
+          "tint": 0.0,
+          "fade": 0.04,
+          "vignette": 0.1,
+          "sharpen": 0.0
+        },
+        "userAnalog": {
+          "lightLeakId": null,
+          "lightLeakIntensity": 0.0,
+          "dustId": null,
+          "dustIntensity": 0.0,
+          "textureId": "T1",
+          "textureIntensity": 0.25,
+          "noise": 0.1,
+          "grain": 0.25,
+          "motionBlur": 0.0
+        },
+        "frame": {
+          "style": "none",
+          "borderScale": 0.5,
+          "bgColorHex": "#E8E5DC",
+          "showDateStamp": true,
+          "dateText": null,
+          "locationText": "",
+          "showExif": false
+        }
+      },
+      {
+        "id": "rcp_manual_grain_03",
+        "name": "SOFT MONO RAW",
+        "createdAt": "2026-11-24T13:15:00Z",
+        "thumbFile": null,
+        "preset": null,
+        "userAdjustments": {
+          "exposure": 0.05,
+          "brightness": 0.0,
+          "contrast": 0.18,
+          "saturation": -1.0,
+          "highlights": -0.1,
+          "shadows": 0.12,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "fade": 0.1,
+          "vignette": 0.15,
+          "sharpen": 0.08
+        },
+        "userAnalog": {
+          "lightLeakId": null,
+          "lightLeakIntensity": 0.0,
+          "dustId": "D2",
+          "dustIntensity": 0.35,
+          "textureId": null,
+          "textureIntensity": 0.0,
+          "noise": 0.15,
+          "grain": 0.3,
+          "motionBlur": 0.12
+        },
+        "frame": {
+          "style": "B1",
+          "borderScale": 0.4,
+          "bgColorHex": "#F5F5F4",
+          "showDateStamp": false,
+          "dateText": null,
+          "locationText": "",
+          "showExif": false
+        }
+      }
+    ]
+  }
+}

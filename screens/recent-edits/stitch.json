@@ -1,0 +1,20 @@
+{
+  "screenKey": "recent-edits",
+  "name": "Bản chỉnh gần đây (Recent Edits)",
+  "projectId": "14442525602878752029",
+  "artboards": [
+    {
+      "state": "default",
+      "screenId": "7be5d696c1394e62990263d4b8d6262c",
+      "resourceName": "projects/14442525602878752029/screens/7be5d696c1394e62990263d4b8d6262c",
+      "title": "03. VibeStudio - Bản chỉnh gần đây",
+      "width": 2560,
+      "height": 2048,
+      "htmlFile": "projects/14442525602878752029/files/3161465203866053235",
+      "screenshotFile": "projects/14442525602878752029/files/10300534308705148818"
+    }
+  ],
+  "dataFiles": [
+    "recent_projects.json"
+  ]
+}

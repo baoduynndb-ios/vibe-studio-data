@@ -1,0 +1,20 @@
+{
+  "screenKey": "settings",
+  "name": "Cài đặt (Settings)",
+  "projectId": "14442525602878752029",
+  "artboards": [
+    {
+      "state": "default",
+      "screenId": "e8d61e7e512f4b7eb27bcfb02c024b9a",
+      "resourceName": "projects/14442525602878752029/screens/e8d61e7e512f4b7eb27bcfb02c024b9a",
+      "title": "10. VibeStudio - Cài đặt",
+      "width": 780,
+      "height": 2958,
+      "htmlFile": "projects/14442525602878752029/files/11670589240707060845",
+      "screenshotFile": "projects/14442525602878752029/files/16262226258365436000"
+    }
+  ],
+  "dataFiles": [
+    "app_config.json"
+  ]
+}

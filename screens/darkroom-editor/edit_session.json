@@ -1,0 +1,62 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "edit": {
+      "projectId": "proj_20261024_001",
+      "updatedAt": "2026-11-24T13:30:00Z",
+      "preset": {
+        "packId": "saigon_vintage_presets",
+        "packCode": "#VN",
+        "packType": "preset",
+        "presetId": "vn_01",
+        "presetCode": "VN1",
+        "cardColorHex": "#D8CFC0",
+        "intensity": 0.8
+      },
+      "userAdjustments": {
+        "exposure": 0.12,
+        "brightness": 0.0,
+        "contrast": 0.06,
+        "saturation": 0.0,
+        "highlights": -0.08,
+        "shadows": 0.1,
+        "temperature": 0.04,
+        "tint": 0.0,
+        "fade": 0.04,
+        "vignette": 0.05,
+        "sharpen": 0.1
+      },
+      "userAnalog": {
+        "lightLeakId": "L3",
+        "lightLeakIntensity": 0.6,
+        "dustId": null,
+        "dustIntensity": 0.0,
+        "textureId": null,
+        "textureIntensity": 0.0,
+        "noise": 0.0,
+        "grain": 0.25,
+        "motionBlur": 0.0
+      },
+      "frame": {
+        "style": "PT2",
+        "borderScale": 0.5,
+        "bgColorHex": "#E8E5DC",
+        "showDateStamp": true,
+        "dateText": "OCT 23 2026",
+        "locationText": "SAIGON",
+        "showExif": true
+      },
+      "crop": {
+        "aspectRatio": null,
+        "cropRect": {
+          "left": 0.0,
+          "top": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "rotationQuarterTurns": 0,
+        "flipX": false
+      }
+    }
+  }
+}

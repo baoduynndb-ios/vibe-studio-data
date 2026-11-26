@@ -1,0 +1,28 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "updatedAt": "2026-11-24T10:50:00Z",
+    "links": {
+      "privacyPolicyUrl": "https://vibestudio.app/privacy",
+      "termsOfServiceUrl": "https://vibestudio.app/terms",
+      "appStoreUrl": "https://apps.apple.com/app/id0000000000",
+      "supportEmail": "support@vibestudio.app"
+    },
+    "community": {
+      "socialHashtag": "#VIBESTUDIO",
+      "shareMessage": {
+        "vi": "Chỉnh ảnh màu phim 35mm cực nghệ với VibeStudio! #VIBESTUDIO",
+        "en": "Edit timeless 35mm film photos locally with VibeStudio! #VIBESTUDIO"
+      }
+    },
+    "features": {
+      "enableAlternateAppIcons": false,
+      "enableAnalogProLock": false,
+      "enablePolaroidProLock": false
+    },
+    "versioning": {
+      "minSupportedAppVersion": "1.0.0",
+      "latestAppVersion": "1.0.0"
+    }
+  }
+}

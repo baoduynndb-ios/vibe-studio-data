@@ -1,0 +1,134 @@
+{
+  "screenKey": "darkroom-editor",
+  "name": "Darkroom Editor",
+  "projectId": "14442525602878752029",
+  "artboards": [
+    {
+      "state": "tab1-color-main",
+      "screenId": "3748322697560096696",
+      "resourceName": "projects/14442525602878752029/screens/3748322697560096696",
+      "title": "08A. Darkroom Editor - Tab 1 MÀU (Main)",
+      "width": 2560,
+      "height": 2048,
+      "htmlFile": "projects/14442525602878752029/files/1935453517825911027",
+      "screenshotFile": "projects/14442525602878752029/files/1854072855573225814"
+    },
+    {
+      "state": "tab1-popup8a-intensity",
+      "screenId": "6028164484304003237",
+      "resourceName": "projects/14442525602878752029/screens/6028164484304003237",
+      "title": "08B. Darkroom Editor - Popup 8A Thước Cuộn Cường Độ",
+      "width": 2560,
+      "height": 2048,
+      "htmlFile": "projects/14442525602878752029/files/18336833118996324983",
+      "screenshotFile": "projects/14442525602878752029/files/7228064282466992296"
+    },
+    {
+      "state": "tab2-popup8b-recipes",
+      "screenId": "0ab75210fdc94c4c998b836b773a16af",
+      "resourceName": "projects/14442525602878752029/screens/0ab75210fdc94c4c998b836b773a16af",
+      "title": "08C. Darkroom Editor - Tab 2 CÔNG THỨC (Popup 8B)",
+      "width": 780,
+      "height": 2190,
+      "htmlFile": "projects/14442525602878752029/files/1693266253800462017",
+      "screenshotFile": "projects/14442525602878752029/files/4146964619734863047"
+    },
+    {
+      "state": "tab2-popup8c-confirm",
+      "screenId": "4435755cc9e2403a98127dd38c2a57f5",
+      "resourceName": "projects/14442525602878752029/screens/4435755cc9e2403a98127dd38c2a57f5",
+      "title": "08D. Darkroom Editor - Popup 8C (Xác nhận Áp dụng)",
+      "width": 780,
+      "height": 2158,
+      "htmlFile": "projects/14442525602878752029/files/2593676134850367903",
+      "screenshotFile": "projects/14442525602878752029/files/8473980893796947876"
+    },
+    {
+      "state": "tab2-qr-ticket-scanner",
+      "screenId": "552d6daa55c04a078ea587e766fa84b5",
+      "resourceName": "projects/14442525602878752029/screens/552d6daa55c04a078ea587e766fa84b5",
+      "title": "08E. Darkroom Editor - Thẻ QR #VIBESTUDIO & Quét QR",
+      "width": 780,
+      "height": 2054,
+      "htmlFile": "projects/14442525602878752029/files/4272650077535561457",
+      "screenshotFile": "projects/14442525602878752029/files/16061486608962614440"
+    },
+    {
+      "state": "tab3-analog-main",
+      "screenId": "2901d1c53dc04c59857228b218800749",
+      "resourceName": "projects/14442525602878752029/screens/2901d1c53dc04c59857228b218800749",
+      "title": "08F. Darkroom Editor - Tab 3 ANALOG (Main)",
+      "width": 780,
+      "height": 1866,
+      "htmlFile": "projects/14442525602878752029/files/7781159706164248278",
+      "screenshotFile": "projects/14442525602878752029/files/4006309558435294661"
+    },
+    {
+      "state": "tab3-analog-ruler",
+      "screenId": "785cf3be8bcc4ea3ac5cf440387bd3e0",
+      "resourceName": "projects/14442525602878752029/screens/785cf3be8bcc4ea3ac5cf440387bd3e0",
+      "title": "08G. Darkroom Editor - Tab 3 ANALOG (Bottom Sheet Thước Cuộn)",
+      "width": 780,
+      "height": 2086,
+      "htmlFile": "projects/14442525602878752029/files/12300174890627292577",
+      "screenshotFile": "projects/14442525602878752029/files/14689021793962556437"
+    },
+    {
+      "state": "tab4-polaroid-pt2",
+      "screenId": "b74af6c4b0ac41f3b0c66f550f4f31f2",
+      "resourceName": "projects/14442525602878752029/screens/b74af6c4b0ac41f3b0c66f550f4f31f2",
+      "title": "08H. Darkroom Editor - Tab 4 POLAROID (Main - Mẫu PT2)",
+      "width": 780,
+      "height": 1768,
+      "htmlFile": "projects/14442525602878752029/files/15158820709674211851",
+      "screenshotFile": "projects/14442525602878752029/files/279671585789436503"
+    },
+    {
+      "state": "tab4-polaroid-text-sheet",
+      "screenId": "d23664c7fba146848ae904e133f59bbb",
+      "resourceName": "projects/14442525602878752029/screens/d23664c7fba146848ae904e133f59bbb",
+      "title": "08I. Darkroom Editor - Tab 4 POLAROID (Sheet CHỮ TRÊN KHUNG)",
+      "width": 780,
+      "height": 1768,
+      "htmlFile": "projects/14442525602878752029/files/6585407408425556901",
+      "screenshotFile": "projects/14442525602878752029/files/2981334738991988883"
+    },
+    {
+      "state": "tab5-adjust-main",
+      "screenId": "ae86eefc7002412ea6e74fd0425ba713",
+      "resourceName": "projects/14442525602878752029/screens/ae86eefc7002412ea6e74fd0425ba713",
+      "title": "08J. Darkroom Editor - Tab 5 TINH CHỈNH (Main)",
+      "width": 780,
+      "height": 1768,
+      "htmlFile": "projects/14442525602878752029/files/2004577298494012142",
+      "screenshotFile": "projects/14442525602878752029/files/170058507260970396"
+    },
+    {
+      "state": "tab5-adjust-unipolar",
+      "screenId": "2c36f9e8f9364c6d977e5a3ae39586bb",
+      "resourceName": "projects/14442525602878752029/screens/2c36f9e8f9364c6d977e5a3ae39586bb",
+      "title": "08K. Darkroom Editor - Tab 5 TINH CHỈNH (Thước 1 chiều 0%→100%)",
+      "width": 780,
+      "height": 1768,
+      "htmlFile": "projects/14442525602878752029/files/6011887831081910841",
+      "screenshotFile": "projects/14442525602878752029/files/5601042012685976790"
+    },
+    {
+      "state": "tab5-adjust-bipolar",
+      "screenId": "bd1432903d8a46d6a0e57b49196fbaf7",
+      "resourceName": "projects/14442525602878752029/screens/bd1432903d8a46d6a0e57b49196fbaf7",
+      "title": "08L. Darkroom Editor - Tab 5 TINH CHỈNH (Thước 2 chiều -100%↔+100%)",
+      "width": 780,
+      "height": 1768,
+      "htmlFile": "projects/14442525602878752029/files/9066893799132441140",
+      "screenshotFile": "projects/14442525602878752029/files/15578092710909180693"
+    }
+  ],
+  "dataFiles": [
+    "analog_catalog.json",
+    "edit_session.json",
+    "favorite_presets.json",
+    "polaroid_catalog.json",
+    "recipes.json"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "screenKey": "color-packs",
+  "name": "Gói màu (Color Packs)",
+  "projectId": "14442525602878752029",
+  "artboards": [
+    {
+      "state": "tab-new",
+      "screenId": "92e60ccbdf8f473ea1ffec8a1a9b3ae2",
+      "resourceName": "projects/14442525602878752029/screens/92e60ccbdf8f473ea1ffec8a1a9b3ae2",
+      "title": "04A. VibeStudio - Gói màu Mới",
+      "width": 780,
+      "height": 2910,
+      "htmlFile": "projects/14442525602878752029/files/14523346177992611545",
+      "screenshotFile": "projects/14442525602878752029/files/14991681307322475751"
+    },
+    {
+      "state": "tab-downloaded",
+      "screenId": "c7075f5f5b484427b8ffb1734d7d202b",
+      "resourceName": "projects/14442525602878752029/screens/c7075f5f5b484427b8ffb1734d7d202b",
+      "title": "04B. VibeStudio - Gói màu Đã tải",
+      "width": 780,
+      "height": 2882,
+      "htmlFile": "projects/14442525602878752029/files/9114755052836731201",
+      "screenshotFile": "projects/14442525602878752029/files/16153976511421060346"
+    }
+  ],
+  "dataFiles": [
+    "manifest_builtin.json",
+    "manifest_lut.json",
+    "manifest_preset.json",
+    "packages.json"
+  ]
+}

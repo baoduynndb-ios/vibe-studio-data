@@ -1,0 +1,82 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "pack": {
+      "id": "custom_my_saigon_luts",
+      "code": "#MY",
+      "name": "MY SAIGON LUTS",
+      "packType": "customLut",
+      "source": "custom",
+      "version": 1,
+      "badge": "VIBE",
+      "cardColorHex": "#E8DFCE",
+      "coverFile": "cover.jpg",
+      "createdAt": "2026-11-23T14:00:00Z",
+      "updatedAt": "2026-11-23T14:00:00Z"
+    },
+    "presets": [
+      {
+        "id": "sg_01",
+        "code": "SG1",
+        "name": "SAIGON NIGHT 01",
+        "category": "custom",
+        "lutFile": "luts/sg_01.png",
+        "defaultIntensity": 1.0,
+        "cubeMeta": {
+          "originalFileName": "saigon_night_01.cube",
+          "cubeSize": 33,
+          "originalSizeBytes": 962560
+        },
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.0
+        },
+        "toneCurves": {
+          "master": [[0, 0], [255, 255]],
+          "red": [[0, 0], [255, 255]],
+          "green": [[0, 0], [255, 255]],
+          "blue": [[0, 0], [255, 255]]
+        },
+        "analog": {
+          "grain": 0.0,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sg_03",
+        "code": "SG3",
+        "name": "TUNGSTEN COFFEE",
+        "category": "custom",
+        "lutFile": "luts/sg_03.png",
+        "defaultIntensity": 1.0,
+        "cubeMeta": {
+          "originalFileName": "tungsten_coffee_17.cube",
+          "cubeSize": 17,
+          "originalSizeBytes": 151552
+        },
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.0
+        },
+        "toneCurves": {
+          "master": [[0, 0], [255, 255]],
+          "red": [[0, 0], [255, 255]],
+          "green": [[0, 0], [255, 255]],
+          "blue": [[0, 0], [255, 255]]
+        },
+        "analog": {
+          "grain": 0.0,
+          "fade": 0.0
+        }
+      }
+    ]
+  }
+}

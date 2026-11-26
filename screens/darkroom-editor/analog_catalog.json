@@ -1,0 +1,303 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "overlayCategories": [
+      {
+        "id": "leak",
+        "title": {
+          "vi": "Rò sáng",
+          "en": "Light Leak"
+        },
+        "defaultBlendMode": "screen",
+        "defaultIntensity": 0.6,
+        "sortOrder": 1,
+        "items": [
+          {
+            "id": "L1",
+            "code": "L1",
+            "name": {
+              "vi": "Xanh hổ phách",
+              "en": "Blue Amber"
+            },
+            "assetFile": "leaks/l1.webp",
+            "thumbFile": "leaks/l1_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.6,
+            "isPro": false,
+            "sortOrder": 1
+          },
+          {
+            "id": "L2",
+            "code": "L2",
+            "name": {
+              "vi": "Góc nắng ấm",
+              "en": "Warm Corner"
+            },
+            "assetFile": "leaks/l2.webp",
+            "thumbFile": "leaks/l2_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.6,
+            "isPro": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "L3",
+            "code": "L3",
+            "name": {
+              "vi": "Hoàng hôn lăng kính",
+              "en": "Prism Sunset"
+            },
+            "assetFile": "leaks/l3.webp",
+            "thumbFile": "leaks/l3_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.6,
+            "isPro": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "L4",
+            "code": "L4",
+            "name": {
+              "vi": "Vệt cháy chéo",
+              "en": "Diagonal Burn"
+            },
+            "assetFile": "leaks/l4.webp",
+            "thumbFile": "leaks/l4_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.6,
+            "isPro": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "L5",
+            "code": "L5",
+            "name": {
+              "vi": "Rìa phim đỏ",
+              "en": "Red Edge"
+            },
+            "assetFile": "leaks/l5.webp",
+            "thumbFile": "leaks/l5_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.6,
+            "isPro": true,
+            "sortOrder": 5
+          }
+        ]
+      },
+      {
+        "id": "dust",
+        "title": {
+          "vi": "Hạt phim",
+          "en": "Film Dust"
+        },
+        "defaultBlendMode": "screen",
+        "defaultIntensity": 0.45,
+        "sortOrder": 2,
+        "items": [
+          {
+            "id": "D1",
+            "code": "D1",
+            "name": {
+              "vi": "Bụi mịn nhẹ",
+              "en": "Fine Dust"
+            },
+            "assetFile": "dust/d1.webp",
+            "thumbFile": "dust/d1_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.45,
+            "isPro": false,
+            "sortOrder": 1
+          },
+          {
+            "id": "D2",
+            "code": "D2",
+            "name": {
+              "vi": "Xước mảnh 35mm",
+              "en": "35mm Scratch"
+            },
+            "assetFile": "dust/d2.webp",
+            "thumbFile": "dust/d2_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.45,
+            "isPro": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "D3",
+            "code": "D3",
+            "name": {
+              "vi": "Hạt bụi cổ điển",
+              "en": "Vintage Specks"
+            },
+            "assetFile": "dust/d3.webp",
+            "thumbFile": "dust/d3_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.45,
+            "isPro": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "D4",
+            "code": "D4",
+            "name": {
+              "vi": "Vệt cuộn phim",
+              "en": "Reel Lines"
+            },
+            "assetFile": "dust/d4.webp",
+            "thumbFile": "dust/d4_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.45,
+            "isPro": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "D5",
+            "code": "D5",
+            "name": {
+              "vi": "Bụi tối buồng rửa",
+              "en": "Darkroom Debris"
+            },
+            "assetFile": "dust/d5.webp",
+            "thumbFile": "dust/d5_thumb.webp",
+            "blendMode": "screen",
+            "defaultIntensity": 0.45,
+            "isPro": true,
+            "sortOrder": 5
+          }
+        ]
+      },
+      {
+        "id": "texture",
+        "title": {
+          "vi": "Texture",
+          "en": "Texture"
+        },
+        "defaultBlendMode": "overlay",
+        "defaultIntensity": 0.35,
+        "sortOrder": 3,
+        "items": [
+          {
+            "id": "T1",
+            "code": "T1",
+            "name": {
+              "vi": "Giấy ảnh mịn",
+              "en": "Matte Paper"
+            },
+            "assetFile": "textures/t1.webp",
+            "thumbFile": "textures/t1_thumb.webp",
+            "blendMode": "overlay",
+            "defaultIntensity": 0.35,
+            "isPro": false,
+            "sortOrder": 1
+          },
+          {
+            "id": "T2",
+            "code": "T2",
+            "name": {
+              "vi": "Vân vải nhẹ",
+              "en": "Soft Linen"
+            },
+            "assetFile": "textures/t2.webp",
+            "thumbFile": "textures/t2_thumb.webp",
+            "blendMode": "overlay",
+            "defaultIntensity": 0.35,
+            "isPro": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "T3",
+            "code": "T3",
+            "name": {
+              "vi": "Giấy cũ ố vàng",
+              "en": "Aged Print"
+            },
+            "assetFile": "textures/t3.webp",
+            "thumbFile": "textures/t3_thumb.webp",
+            "blendMode": "softLight",
+            "defaultIntensity": 0.35,
+            "isPro": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "T4",
+            "code": "T4",
+            "name": {
+              "vi": "Kính mờ analog",
+              "en": "Frosted Glass"
+            },
+            "assetFile": "textures/t4.webp",
+            "thumbFile": "textures/t4_thumb.webp",
+            "blendMode": "overlay",
+            "defaultIntensity": 0.35,
+            "isPro": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "T5",
+            "code": "T5",
+            "name": {
+              "vi": "Bề mặt giấy tạp chí",
+              "en": "Editorial Stock"
+            },
+            "assetFile": "textures/t5.webp",
+            "thumbFile": "textures/t5_thumb.webp",
+            "blendMode": "softLight",
+            "defaultIntensity": 0.35,
+            "isPro": true,
+            "sortOrder": 5
+          }
+        ]
+      }
+    ],
+    "quickEffects": [
+      {
+        "id": "noise",
+        "title": {
+          "vi": "NHIỄU",
+          "en": "NOISE"
+        },
+        "iconKey": "noise",
+        "storageField": "userAnalog.noise",
+        "defaultValue": 0.0,
+        "isPro": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "grain",
+        "title": {
+          "vi": "NHIỄU HẠT",
+          "en": "GRAIN"
+        },
+        "iconKey": "grain",
+        "storageField": "userAnalog.grain",
+        "defaultValue": 0.0,
+        "isPro": true,
+        "sortOrder": 2
+      },
+      {
+        "id": "motionBlur",
+        "title": {
+          "vi": "MOTION BLUR",
+          "en": "MOTION BLUR"
+        },
+        "iconKey": "motionBlur",
+        "storageField": "userAnalog.motionBlur",
+        "defaultValue": 0.0,
+        "isPro": true,
+        "sortOrder": 3
+      },
+      {
+        "id": "vignette",
+        "title": {
+          "vi": "TỐI GÓC",
+          "en": "VIGNETTE"
+        },
+        "iconKey": "vignette",
+        "storageField": "userAdjustments.vignette",
+        "defaultValue": 0.0,
+        "isPro": false,
+        "sortOrder": 4
+      }
+    ]
+  }
+}

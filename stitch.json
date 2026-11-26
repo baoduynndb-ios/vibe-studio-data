@@ -1,0 +1,74 @@
+{
+  "project": {
+    "id": "14442525602878752029",
+    "resourceName": "projects/14442525602878752029",
+    "title": "Vibe Studio Final",
+    "deviceType": "MOBILE",
+    "designSystemAsset": "assets/8fc5179fbfb74ccfabc470b56180109c"
+  },
+  "designDocument": {
+    "screenId": "9772100778047727635",
+    "resourceName": "projects/14442525602878752029/screens/9772100778047727635",
+    "title": "DESIGN.md",
+    "htmlFile": "projects/14442525602878752029/files/9772100778047729378"
+  },
+  "screens": [
+    {
+      "screenKey": "onboarding",
+      "name": "Onboarding Slider",
+      "path": "screens/onboarding",
+      "stitchMeta": "screens/onboarding/stitch.json",
+      "artboardCount": 0,
+      "status": "DEFERRED"
+    },
+    {
+      "screenKey": "home",
+      "name": "Editorial Home",
+      "path": "screens/home",
+      "stitchMeta": "screens/home/stitch.json",
+      "artboardCount": 1
+    },
+    {
+      "screenKey": "recent-edits",
+      "name": "Bản chỉnh gần đây (Recent Edits)",
+      "path": "screens/recent-edits",
+      "stitchMeta": "screens/recent-edits/stitch.json",
+      "artboardCount": 1
+    },
+    {
+      "screenKey": "color-packs",
+      "name": "Gói màu (Color Packs)",
+      "path": "screens/color-packs",
+      "stitchMeta": "screens/color-packs/stitch.json",
+      "artboardCount": 2
+    },
+    {
+      "screenKey": "color-pack-detail",
+      "name": "Chi tiết Gói màu (Color Pack Detail)",
+      "path": "screens/color-pack-detail",
+      "stitchMeta": "screens/color-pack-detail/stitch.json",
+      "artboardCount": 2
+    },
+    {
+      "screenKey": "create-color-pack",
+      "name": "Tạo Gói Màu (Create Color Pack)",
+      "path": "screens/create-color-pack",
+      "stitchMeta": "screens/create-color-pack/stitch.json",
+      "artboardCount": 1
+    },
+    {
+      "screenKey": "darkroom-editor",
+      "name": "Darkroom Editor",
+      "path": "screens/darkroom-editor",
+      "stitchMeta": "screens/darkroom-editor/stitch.json",
+      "artboardCount": 12
+    },
+    {
+      "screenKey": "settings",
+      "name": "Cài đặt (Settings)",
+      "path": "screens/settings",
+      "stitchMeta": "screens/settings/stitch.json",
+      "artboardCount": 1
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "pack": {
+      "id": "vibe_starter",
+      "code": "#VS",
+      "name": "VIBE STARTER",
+      "packType": "lut",
+      "source": "builtin",
+      "version": 1,
+      "badge": "VIBE",
+      "cardColorHex": "#C2C9BF",
+      "coverFile": "cover.webp"
+    },
+    "presets": [
+      {
+        "id": "vs_01",
+        "code": "VS1",
+        "name": "DAILY FILM",
+        "category": "natural",
+        "lutFile": "luts/vs_01.png",
+        "defaultIntensity": 1.0,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.04,
+          "saturation": 0.02,
+          "temperature": 0.04,
+          "tint": 0.0,
+          "vignette": 0.05
+        },
+        "toneCurves": {
+          "master": [[0, 6], [255, 252]],
+          "red": [[0, 0], [255, 255]],
+          "green": [[0, 0], [255, 255]],
+          "blue": [[0, 0], [255, 255]]
+        },
+        "analog": {
+          "grain": 0.12,
+          "fade": 0.02
+        }
+      },
+      {
+        "id": "vs_02",
+        "code": "VS2",
+        "name": "SILVER MONO",
+        "category": "bw",
+        "lutFile": null,
+        "defaultIntensity": 1.0,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.2,
+          "saturation": -1.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.15
+        },
+        "toneCurves": {
+          "master": [[0, 10], [64, 52], [192, 204], [255, 248]],
+          "red": [[0, 0], [255, 255]],
+          "green": [[0, 0], [255, 255]],
+          "blue": [[0, 0], [255, 255]]
+        },
+        "analog": {
+          "grain": 0.28,
+          "fade": 0.06
+        }
+      }
+    ]
+  }
+}

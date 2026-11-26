@@ -1,0 +1,20 @@
+{
+  "screenKey": "create-color-pack",
+  "name": "Tạo Gói Màu (Create Color Pack)",
+  "projectId": "14442525602878752029",
+  "artboards": [
+    {
+      "state": "default",
+      "screenId": "d618ba3bd836454e91d720cadd75cf0d",
+      "resourceName": "projects/14442525602878752029/screens/d618ba3bd836454e91d720cadd75cf0d",
+      "title": "11. VibeStudio - Tạo Gói Màu (.cube)",
+      "width": 780,
+      "height": 3226,
+      "htmlFile": "projects/14442525602878752029/files/7562094071693381950",
+      "screenshotFile": "projects/14442525602878752029/files/16904373513547743810"
+    }
+  ],
+  "dataFiles": [
+    "manifest_custom_lut.json"
+  ]
+}

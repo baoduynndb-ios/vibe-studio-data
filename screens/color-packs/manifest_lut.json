@@ -1,0 +1,70 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "pack": {
+      "id": "amber_gold_400",
+      "code": "#AG",
+      "name": "AMBER GOLD 400",
+      "packType": "lut",
+      "source": "downloaded",
+      "version": 1,
+      "badge": "VIBE",
+      "cardColorHex": "#F8E387",
+      "coverFile": "cover.webp"
+    },
+    "presets": [
+      {
+        "id": "ag_01",
+        "code": "AG1",
+        "name": "GOLDEN HOUR",
+        "category": "warm",
+        "lutFile": "luts/ag_01.png",
+        "defaultIntensity": 1.0,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.0
+        },
+        "toneCurves": {
+          "master": [[0, 0], [255, 255]],
+          "red": [[0, 0], [255, 255]],
+          "green": [[0, 0], [255, 255]],
+          "blue": [[0, 0], [255, 255]]
+        },
+        "analog": {
+          "grain": 0.0,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "ag_04",
+        "code": "AG4",
+        "name": "SUNSET COAST",
+        "category": "vintage",
+        "lutFile": "luts/ag_04.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.02,
+          "contrast": 0.06,
+          "saturation": 0.05,
+          "temperature": 0.08,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [[0, 8], [255, 250]],
+          "red": [[0, 0], [255, 255]],
+          "green": [[0, 0], [255, 255]],
+          "blue": [[0, 0], [255, 255]]
+        },
+        "analog": {
+          "grain": 0.25,
+          "fade": 0.06
+        }
+      }
+    ]
+  }
+}
