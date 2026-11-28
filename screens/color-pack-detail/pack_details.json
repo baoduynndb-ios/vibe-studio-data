@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-28T13:03:40Z",
+    "updatedAt": "2026-11-28T15:01:12Z",
     "packDetails": [
       {
         "id": "misty_400h",
@@ -34,7 +34,7 @@
           "sha256": "<PENDING_LUT_FILES>"
         },
         "preview": {
-          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/misty_400h/sample.webp",
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/misty_400h/cover.webp",
           "presets": [
             {
               "id": "ms_02",
@@ -139,7 +139,7 @@
           "sha256": "022661c40572b0bfdbb5f0c390e45a28f75d76978380be64673e1450baadb454"
         },
         "preview": {
-          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/saigon_vintage/sample.webp",
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/saigon_vintage/cover.webp",
           "presets": [
             {
               "id": "vn_01",
@@ -402,7 +402,7 @@
           "sha256": "ec4acafd6bf78c66c7a1691a7714bc75a3ebe183e4765e26e50d5e2f3fbc8c81"
         },
         "preview": {
-          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/pastel_nostalgia/sample.webp",
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/pastel_nostalgia/cover.webp",
           "presets": [
             {
               "id": "pn_01",
@@ -600,7 +600,7 @@
           "sha256": "<PENDING_LUT_FILES>"
         },
         "preview": {
-          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/amber_gold_400/sample.webp",
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/amber_gold_400/cover.webp",
           "presets": [
             {
               "id": "ag_01",
