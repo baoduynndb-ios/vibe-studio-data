@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-28T15:01:12Z",
+    "updatedAt": "2026-11-29T13:52:54Z",
     "packDetails": [
       {
         "id": "misty_400h",
@@ -722,6 +722,652 @@
               "analog": {
                 "grain": 0.25,
                 "fade": 0.06
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "passport_10",
+        "code": "#PS",
+        "name": "PASSPORT 10",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "cardColorHex": "#D8C8B4",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/cover.webp",
+        "presetCount": 10,
+        "downloadsCount": 0,
+        "story": {
+          "vi": [
+            "Passport 10 gói gọn 10 sắc màu đặc trưng từ Việt Nam, Đông Á đến Châu Âu — từ nắng nhiệt đới, nét kem mịn Hàn-Nhật đến chất phim hoài cổ Paris, Moscow và Địa Trung Hải.",
+            "Mỗi màu ảnh được cân chỉnh sẵn dải sáng, vùng da và tách lớp HSL để giữ chi tiết tự nhiên khi lướt chọn nhanh trong Darkroom hoặc chỉnh sâu từng thanh trượt."
+          ],
+          "en": [
+            "Passport 10 brings together 10 signature color grades across Vietnam, East Asia, and Europe—from tropical warmth and airy Seoul-Kyoto tones to classic Parisian, Moscow, and Mediterranean cinema looks.",
+            "Each LUT is calibrated with balanced highlight roll-off, natural skin rendering, and refined HSL separation for effortless one-tap previews or fine-tuned edits inside Darkroom."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/passport_10_v1.zip",
+          "sizeBytes": 1663308,
+          "sha256": "a868e1b3dc12db9cae3c4b82b0270234e15559b27d46ba88622b130e1b81b40d"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/cover.webp",
+          "presets": [
+            {
+              "id": "ps_01",
+              "code": "#PS 01",
+              "name": "VIETNAM HERITAGE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_01.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.08
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.14,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "ps_02",
+              "code": "#PS 02",
+              "name": "SEOUL CLEAN",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_02.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.05
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "ps_03",
+              "code": "#PS 03",
+              "name": "KYOTO AIRY",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_03.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "ps_04",
+              "code": "#PS 04",
+              "name": "ORIENT CINEMA",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_04.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "ps_05",
+              "code": "#PS 05",
+              "name": "SWISS ALPINE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_05.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.05
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "ps_06",
+              "code": "#PS 06",
+              "name": "PARIS CHIC",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_06.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.08
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.14,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "ps_07",
+              "code": "#PS 07",
+              "name": "MOSCOW FILM",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_07.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.22,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "ps_08",
+              "code": "#PS 08",
+              "name": "ITALIAN RIVIERA",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_08.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.14,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "ps_09",
+              "code": "#PS 09",
+              "name": "AEGEAN BLUE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_09.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.0
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "ps_10",
+              "code": "#PS 10",
+              "name": "LONDON SLATE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_10.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
               }
             }
           ]

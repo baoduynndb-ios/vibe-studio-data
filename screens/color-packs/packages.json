@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-28T13:03:40Z",
+    "updatedAt": "2026-11-29T13:52:54Z",
     "packages": [
       {
         "id": "misty_400h",
@@ -105,6 +105,34 @@
           "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/amber_gold_400/amber_gold_400_v1.zip",
           "sizeBytes": 0,
           "sha256": "<PENDING_LUT_FILES>"
+        }
+      },
+      {
+        "id": "passport_10",
+        "code": "#PS",
+        "name": "PASSPORT 10",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 5,
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "moods": [
+          "warm",
+          "cool",
+          "vintage",
+          "natural"
+        ],
+        "cardColorHex": "#D8C8B4",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/cover.webp",
+        "presetCount": 10,
+        "downloadsCount": 0,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/passport_10_v1.zip",
+          "sizeBytes": 1663308,
+          "sha256": "a868e1b3dc12db9cae3c4b82b0270234e15559b27d46ba88622b130e1b81b40d"
         }
       }
     ]
