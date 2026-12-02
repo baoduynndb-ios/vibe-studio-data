@@ -41,9 +41,11 @@
           "motionBlur": 0.0
         },
         "frame": {
-          "style": "PT2",
-          "borderScale": 0.5,
-          "bgColorHex": "#E8E5DC",
+          "style": "vien_header_date",
+          "bgColorHex": "#F2E5BC",
+          "captionText": "",
+          "fontStyle": "mono",
+          "textColorHex": "#101010",
           "showDateStamp": true,
           "dateText": null,
           "locationText": "",
@@ -90,8 +92,10 @@
         },
         "frame": {
           "style": "none",
-          "borderScale": 0.5,
-          "bgColorHex": "#E8E5DC",
+          "bgColorHex": "#F2E5BC",
+          "captionText": "",
+          "fontStyle": "mono",
+          "textColorHex": "#101010",
           "showDateStamp": true,
           "dateText": null,
           "locationText": "",
@@ -129,9 +133,11 @@
           "motionBlur": 0.12
         },
         "frame": {
-          "style": "B1",
-          "borderScale": 0.4,
-          "bgColorHex": "#F5F5F4",
+          "style": "vien_thin",
+          "bgColorHex": "#EB8B7D",
+          "captionText": "",
+          "fontStyle": "sans",
+          "textColorHex": "#FFFFFF",
           "showDateStamp": false,
           "dateText": null,
           "locationText": "",

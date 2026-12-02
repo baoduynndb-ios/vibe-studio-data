@@ -38,11 +38,13 @@
         "motionBlur": 0.0
       },
       "frame": {
-        "style": "PT2",
-        "borderScale": 0.5,
-        "bgColorHex": "#E8E5DC",
+        "style": "vien_header_date",
+        "bgColorHex": "#F2E5BC",
+        "captionText": "MOMENTS IN SAIGON",
+        "fontStyle": "mono",
+        "textColorHex": "#101010",
         "showDateStamp": true,
-        "dateText": "OCT 23 2026",
+        "dateText": "NOV 30 2026",
         "locationText": "SAIGON",
         "showExif": true
       },

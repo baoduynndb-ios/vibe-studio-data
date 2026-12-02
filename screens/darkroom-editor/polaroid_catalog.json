@@ -1,10 +1,12 @@
 {
   "data": {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
+    "updatedAt": "2026-12-02T01:07:48Z",
     "defaults": {
       "style": "none",
-      "borderScale": 0.5,
-      "bgColorHex": "#E8E5DC",
+      "bgColorHex": "#F2E5BC",
+      "fontStyle": "mono",
+      "textColorHex": "#101010",
       "showDateStamp": true,
       "showExif": true,
       "fallbackPaletteHexes": [
@@ -15,222 +17,835 @@
         "#D7CDB8"
       ]
     },
-    "swatchColors": [
+    "vienSwatchColors": [
       {
-        "id": "cream",
-        "hex": "#E8E5DC",
+        "id": "coral",
+        "hex": "#EB8B7D",
         "name": {
-          "vi": "Kem cổ điển",
-          "en": "Vintage Cream"
+          "vi": "San hô",
+          "en": "Warm Coral"
         },
         "sortOrder": 1
       },
       {
-        "id": "paperWhite",
-        "hex": "#F5F5F4",
+        "id": "cream",
+        "hex": "#F2E5BC",
         "name": {
-          "vi": "Trắng giấy ảnh",
-          "en": "Paper White"
+          "vi": "Kem vàng",
+          "en": "Vintage Cream"
         },
         "sortOrder": 2
       },
       {
-        "id": "darkroomBlack",
-        "hex": "#242424",
+        "id": "skyBlue",
+        "hex": "#8EBFE8",
         "name": {
-          "vi": "Đen phòng tối",
-          "en": "Darkroom Matte"
+          "vi": "Xanh trời",
+          "en": "Sky Blue"
         },
+        "sortOrder": 3
+      }
+    ],
+    "textFontOptions": [
+      "mono",
+      "sans",
+      "serif"
+    ],
+    "textColorOptions": [
+      "#101010",
+      "#FFFFFF",
+      "#F3A622",
+      "#C84B31"
+    ],
+    "categories": [
+      {
+        "id": "vien",
+        "label": {
+          "vi": "VIỀN",
+          "en": "BORDER"
+        },
+        "supportsColorDots": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "digital",
+        "label": {
+          "vi": "DIGITAL",
+          "en": "DIGITAL"
+        },
+        "supportsColorDots": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "film",
+        "label": {
+          "vi": "FILM",
+          "en": "FILM"
+        },
+        "supportsColorDots": false,
         "sortOrder": 3
       },
       {
-        "id": "warmSand",
-        "hex": "#A68A68",
-        "name": {
-          "vi": "Nâu cát ấm",
-          "en": "Warm Sand"
+        "id": "gallery",
+        "label": {
+          "vi": "GALLERY",
+          "en": "GALLERY"
         },
+        "supportsColorDots": false,
         "sortOrder": 4
       },
       {
-        "id": "slateBlue",
-        "hex": "#556878",
-        "name": {
-          "vi": "Xanh đá trầm",
-          "en": "Slate Blue"
+        "id": "instant",
+        "label": {
+          "vi": "INSTANT",
+          "en": "INSTANT"
         },
+        "supportsColorDots": false,
         "sortOrder": 5
       },
       {
-        "id": "filmBurgundy",
-        "hex": "#7C3236",
-        "name": {
-          "vi": "Đỏ rượu vang",
-          "en": "Film Burgundy"
+        "id": "paper",
+        "label": {
+          "vi": "PAPER",
+          "en": "PAPER"
         },
+        "supportsColorDots": false,
         "sortOrder": 6
+      },
+      {
+        "id": "photobooth",
+        "label": {
+          "vi": "PHOTOBOOTH",
+          "en": "PHOTOBOOTH"
+        },
+        "supportsColorDots": false,
+        "sortOrder": 7
+      },
+      {
+        "id": "window",
+        "label": {
+          "vi": "WINDOW",
+          "en": "WINDOW"
+        },
+        "supportsColorDots": false,
+        "sortOrder": 8
       }
     ],
     "frames": [
       {
         "id": "none",
-        "code": "None",
+        "categoryId": "vien",
+        "version": 1,
         "name": {
           "vi": "Không khung",
           "en": "None"
         },
+        "renderMode": "none",
         "layoutType": "none",
-        "iconKey": "none",
-        "supportsText": false,
-        "supportsDate": false,
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": null,
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": false,
+        "supportsBorderMeta": false,
         "supportsPalette": false,
         "supportsExif": false,
         "isPro": false,
         "sortOrder": 0
       },
       {
-        "id": "B1",
-        "code": "B1",
+        "id": "vien_thin",
+        "categoryId": "vien",
+        "version": 1,
         "name": {
-          "vi": "Viền đều tối giản",
-          "en": "Balanced Border"
+          "vi": "Viền mỏng tối giản",
+          "en": "Minimal Thin"
         },
-        "layoutType": "evenBorder",
-        "iconKey": "b1",
-        "supportsText": false,
-        "supportsDate": false,
+        "renderMode": "vector",
+        "layoutType": "evenThin",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#F2E5BC",
+        "slotCount": 1,
+        "supportsColorDots": true,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
         "supportsPalette": false,
         "supportsExif": false,
         "isPro": false,
         "sortOrder": 1
       },
       {
-        "id": "P1",
-        "code": "P1",
+        "id": "vien_header_date",
+        "categoryId": "vien",
+        "version": 1,
         "name": {
-          "vi": "Khung lấy liền cổ điển",
-          "en": "Classic Instant"
+          "vi": "Đầu trang Ngày & Bảng màu",
+          "en": "Date & Palette Header"
         },
-        "layoutType": "polaroidClassic",
-        "iconKey": "p1",
-        "supportsText": false,
-        "supportsDate": false,
-        "supportsPalette": false,
+        "renderMode": "vector",
+        "layoutType": "headerDatePalette",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#F2E5BC",
+        "slotCount": 1,
+        "supportsColorDots": true,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": true,
         "supportsExif": false,
-        "isPro": false,
+        "isPro": true,
         "sortOrder": 2
       },
       {
-        "id": "P3",
-        "code": "P3",
+        "id": "vien_caption",
+        "categoryId": "vien",
+        "version": 1,
         "name": {
-          "vi": "Tạp chí Ngày & Bảng màu",
-          "en": "Date & Palette Header"
+          "vi": "Chân viền Ghi chú mảnh",
+          "en": "Slim Caption Strip"
         },
-        "layoutType": "headerDatePalette",
-        "iconKey": "p3",
-        "supportsText": true,
-        "supportsDate": true,
-        "supportsPalette": true,
-        "supportsExif": false,
-        "isPro": false,
+        "renderMode": "vector",
+        "layoutType": "footerMicroMeta",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#F2E5BC",
+        "slotCount": 1,
+        "supportsColorDots": true,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": false,
+        "supportsExif": true,
+        "isPro": true,
         "sortOrder": 3
       },
       {
-        "id": "P4",
-        "code": "P4",
+        "id": "vien_polaroid",
+        "categoryId": "vien",
+        "version": 1,
         "name": {
-          "vi": "Khung lấy liền ghi chú trái",
-          "en": "Left Caption Instant"
+          "vi": "Khung lấy liền Cổ điển",
+          "en": "Classic Instant"
         },
-        "layoutType": "footerLeftMeta",
-        "iconKey": "p4",
-        "supportsText": true,
-        "supportsDate": true,
+        "renderMode": "vector",
+        "layoutType": "instantBottom",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#F2E5BC",
+        "slotCount": 1,
+        "supportsColorDots": true,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
         "supportsPalette": false,
         "supportsExif": false,
-        "isPro": true,
+        "isPro": false,
         "sortOrder": 4
       },
       {
-        "id": "PT1",
-        "code": "PT1",
+        "id": "vien_year_footer",
+        "categoryId": "vien",
+        "version": 1,
         "name": {
           "vi": "Chân trang Năm lớn",
           "en": "Year Footer Split"
         },
-        "layoutType": "footerYearRightMeta",
-        "iconKey": "pt1",
-        "supportsText": true,
-        "supportsDate": true,
+        "renderMode": "vector",
+        "layoutType": "footerYearMeta",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#F2E5BC",
+        "slotCount": 1,
+        "supportsColorDots": true,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
         "supportsPalette": false,
         "supportsExif": false,
         "isPro": true,
         "sortOrder": 5
       },
       {
-        "id": "PT2",
-        "code": "PT2",
+        "id": "vien_year_header",
+        "categoryId": "vien",
+        "version": 1,
         "name": {
           "vi": "Ấn phẩm Năm & Bảng màu",
-          "en": "Editorial Year & Palette"
+          "en": "Editorial Year Header"
         },
+        "renderMode": "vector",
         "layoutType": "headerYearPalette",
-        "iconKey": "pt2",
-        "supportsText": true,
-        "supportsDate": true,
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#F2E5BC",
+        "slotCount": 1,
+        "supportsColorDots": true,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
         "supportsPalette": true,
         "supportsExif": false,
         "isPro": true,
         "sortOrder": 6
       },
       {
-        "id": "PT3",
-        "code": "PT3",
+        "id": "vien_double",
+        "categoryId": "vien",
+        "version": 1,
         "name": {
-          "vi": "Đầu trang Năm gọn",
-          "en": "Minimal Year Header"
+          "vi": "Viền kép Tối giản",
+          "en": "Double Hairline"
         },
-        "layoutType": "headerYearLocation",
-        "iconKey": "pt3",
-        "supportsText": true,
-        "supportsDate": true,
+        "renderMode": "vector",
+        "layoutType": "doubleLine",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#F2E5BC",
+        "slotCount": 1,
+        "supportsColorDots": true,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
         "supportsPalette": false,
         "supportsExif": false,
-        "isPro": true,
+        "isPro": false,
         "sortOrder": 7
       },
       {
-        "id": "S1",
-        "code": "S1",
+        "id": "vien_signature",
+        "categoryId": "vien",
+        "version": 1,
         "name": {
-          "vi": "Chữ ký giữa khung",
-          "en": "Centered Signature"
+          "vi": "Chữ ký Ấn phẩm",
+          "en": "Editorial Signature"
         },
+        "renderMode": "vector",
         "layoutType": "footerSignature",
-        "iconKey": "s1",
-        "supportsText": true,
-        "supportsDate": true,
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#F2E5BC",
+        "slotCount": 1,
+        "supportsColorDots": true,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
         "supportsPalette": false,
         "supportsExif": false,
         "isPro": true,
         "sortOrder": 8
       },
       {
-        "id": "E1",
-        "code": "E1",
+        "id": "digital_camcorder",
+        "categoryId": "digital",
+        "version": 1,
         "name": {
-          "vi": "Thông số phim EXIF",
-          "en": "35mm EXIF Strip"
+          "vi": "Kính ngắm Máy quay",
+          "en": "Retro Camcorder REC"
         },
-        "layoutType": "footerExif",
-        "iconKey": "e1",
-        "supportsText": true,
-        "supportsDate": true,
+        "renderMode": "vector",
+        "layoutType": "digitalRec",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#C9CDD2",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": false,
+        "supportsExif": true,
+        "isPro": false,
+        "sortOrder": 9
+      },
+      {
+        "id": "digital_paint",
+        "categoryId": "digital",
+        "version": 1,
+        "name": {
+          "vi": "Cửa sổ Vẽ Cổ điển",
+          "en": "Classic Canvas Window"
+        },
+        "renderMode": "rasterOverlay",
+        "layoutType": "overlayFrame",
+        "overlayUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/overlays/digital_paint.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/thumbs/digital_paint_thumb.webp",
+        "overlaySha256": "b10b6ef5032d483a3aed2db4f11ae3417bde5e931dd8a4c9f4b2d949d11bd1f3",
+        "sizeBytes": 29642,
+        "photoWindowNormalized": {
+          "left": 0.1519,
+          "top": 0.0944,
+          "width": 0.8278,
+          "height": 0.7785
+        },
+        "defaultBgColorHex": "#D4D0C8",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": true,
+        "sortOrder": 10
+      },
+      {
+        "id": "digital_player_silver",
+        "categoryId": "digital",
+        "version": 1,
+        "name": {
+          "vi": "Máy nghe nhạc Bạc",
+          "en": "Silver Pocket Player"
+        },
+        "renderMode": "rasterOverlay",
+        "layoutType": "overlayFrame",
+        "overlayUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/overlays/digital_player_silver.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/thumbs/digital_player_silver_thumb.webp",
+        "overlaySha256": "5f5462c834dedebe9bf7b82a05bdaa6502f721a771ec3f08d008ca32714399f0",
+        "sizeBytes": 23436,
+        "photoWindowNormalized": {
+          "left": 0.1111,
+          "top": 0.0778,
+          "width": 0.7778,
+          "height": 0.5042
+        },
+        "defaultBgColorHex": "#D6D6D6",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": true,
+        "sortOrder": 11
+      },
+      {
+        "id": "digital_cam_dark",
+        "categoryId": "digital",
+        "version": 1,
+        "name": {
+          "vi": "Kính ngắm Đêm Tối",
+          "en": "Night Viewfinder PLAY"
+        },
+        "renderMode": "vector",
+        "layoutType": "digitalPlay",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#111827",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": false,
+        "supportsExif": true,
+        "isPro": false,
+        "sortOrder": 12
+      },
+      {
+        "id": "digital_note_window",
+        "categoryId": "digital",
+        "version": 1,
+        "name": {
+          "vi": "Cửa sổ Ghi chú Cổ",
+          "en": "Classic Menu Window"
+        },
+        "renderMode": "rasterOverlay",
+        "layoutType": "overlayFrame",
+        "overlayUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/overlays/digital_note_window.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/thumbs/digital_note_window_thumb.webp",
+        "overlaySha256": "33f13956722fefe2fdaeb68d24a71495c4973f083bc5c6bce0936d0714558946",
+        "sizeBytes": 15450,
+        "photoWindowNormalized": {
+          "left": 0.0259,
+          "top": 0.1,
+          "width": 0.9481,
+          "height": 0.8444
+        },
+        "defaultBgColorHex": "#D4D0C8",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": true,
+        "sortOrder": 13
+      },
+      {
+        "id": "film_white",
+        "categoryId": "film",
+        "version": 1,
+        "name": {
+          "vi": "Cuộn phim Trắng 35mm",
+          "en": "White 35mm Sprocket"
+        },
+        "renderMode": "vector",
+        "layoutType": "filmVerticalSprocket",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#EFE9DB",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": false,
+        "supportsExif": true,
+        "isPro": false,
+        "sortOrder": 14
+      },
+      {
+        "id": "film_amber",
+        "categoryId": "film",
+        "version": 1,
+        "name": {
+          "vi": "Âm bản Hổ phách",
+          "en": "Amber Negative Strip"
+        },
+        "renderMode": "vector",
+        "layoutType": "filmHorizontalSprocket",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#7A380D",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
         "supportsPalette": false,
         "supportsExif": true,
         "isPro": true,
-        "sortOrder": 9
+        "sortOrder": 15
+      },
+      {
+        "id": "film_dark",
+        "categoryId": "film",
+        "version": 1,
+        "name": {
+          "vi": "Cuộn phim Phòng tối",
+          "en": "Darkroom 35mm Strip"
+        },
+        "renderMode": "vector",
+        "layoutType": "filmVerticalSprocket",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#161411",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": false,
+        "supportsExif": true,
+        "isPro": true,
+        "sortOrder": 16
+      },
+      {
+        "id": "film_cream",
+        "categoryId": "film",
+        "version": 1,
+        "name": {
+          "vi": "Phim Kem Lưu trữ",
+          "en": "Archival Cream Film"
+        },
+        "renderMode": "vector",
+        "layoutType": "filmHorizontalSprocket",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#EFE3C8",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": false,
+        "supportsExif": true,
+        "isPro": true,
+        "sortOrder": 17
+      },
+      {
+        "id": "gallery_wood",
+        "categoryId": "gallery",
+        "version": 1,
+        "name": {
+          "vi": "Khung Gỗ Phòng tranh",
+          "en": "Gallery Beige Wood"
+        },
+        "renderMode": "rasterOverlay",
+        "layoutType": "overlayFrame",
+        "overlayUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/overlays/gallery_wood.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/thumbs/gallery_wood_thumb.webp",
+        "overlaySha256": "a08ca094fb8152e9a00d659851ec446960b24c400986748d34111235b373555f",
+        "sizeBytes": 110124,
+        "photoWindowNormalized": {
+          "left": 0.2046,
+          "top": 0.1451,
+          "width": 0.5918,
+          "height": 0.7049
+        },
+        "defaultBgColorHex": "#C59B38",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": false,
+        "sortOrder": 18
+      },
+      {
+        "id": "gallery_oval_sage",
+        "categoryId": "gallery",
+        "version": 1,
+        "name": {
+          "vi": "Khung Oval Lá Xanh",
+          "en": "Sage Botanical Oval"
+        },
+        "renderMode": "rasterOverlay",
+        "layoutType": "overlayFrame",
+        "overlayUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/overlays/gallery_oval_sage.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/thumbs/gallery_oval_sage_thumb.webp",
+        "overlaySha256": "4df18bfb1bd473ec1b7cc5cffa4dd8b61d85dbd57ecb4fac9febfd4c134aa1a7",
+        "sizeBytes": 152852,
+        "photoWindowNormalized": {
+          "left": 0.2138,
+          "top": 0.2035,
+          "width": 0.5725,
+          "height": 0.6042
+        },
+        "defaultBgColorHex": "#B9C69D",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": true,
+        "sortOrder": 19
+      },
+      {
+        "id": "gallery_baroque_cream",
+        "categoryId": "gallery",
+        "version": 1,
+        "name": {
+          "vi": "Khung Baroque Kem",
+          "en": "Cream Scalloped Frame"
+        },
+        "renderMode": "rasterOverlay",
+        "layoutType": "overlayFrame",
+        "overlayUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/overlays/gallery_baroque_cream.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/thumbs/gallery_baroque_cream_thumb.webp",
+        "overlaySha256": "e19fcb6cd20c615230c2637a41154831d474f896516cec881aeb033706890d8f",
+        "sizeBytes": 173674,
+        "photoWindowNormalized": {
+          "left": 0.2333,
+          "top": 0.1799,
+          "width": 0.5307,
+          "height": 0.6382
+        },
+        "defaultBgColorHex": "#EFE5BA",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": true,
+        "sortOrder": 20
+      },
+      {
+        "id": "gallery_heart_pink",
+        "categoryId": "gallery",
+        "version": 1,
+        "name": {
+          "vi": "Khung Lượn Tim Hồng",
+          "en": "Rose Heart Scallop"
+        },
+        "renderMode": "rasterOverlay",
+        "layoutType": "overlayFrame",
+        "overlayUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/overlays/gallery_heart_pink.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/thumbs/gallery_heart_pink_thumb.webp",
+        "overlaySha256": "f104b1f31b0c22d53cff1d1776ebb94a36ad8440b56273568fdef066bf249d55",
+        "sizeBytes": 114096,
+        "photoWindowNormalized": {
+          "left": 0.2625,
+          "top": 0.216,
+          "width": 0.475,
+          "height": 0.5681
+        },
+        "defaultBgColorHex": "#F5C2C7",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": true,
+        "sortOrder": 21
+      },
+      {
+        "id": "gallery_antique_gold",
+        "categoryId": "gallery",
+        "version": 1,
+        "name": {
+          "vi": "Khung Vàng Cổ Chạm khắc",
+          "en": "Carved Antique Gold"
+        },
+        "renderMode": "rasterOverlay",
+        "layoutType": "overlayFrame",
+        "overlayUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/overlays/gallery_antique_gold.webp",
+        "thumbUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/polaroid/thumbs/gallery_antique_gold_thumb.webp",
+        "overlaySha256": "97cdaaca344a031da9ebb369a07cc2b30193078d82a5cf00b730e22dfc10c8e3",
+        "sizeBytes": 318366,
+        "photoWindowNormalized": {
+          "left": 0.2496,
+          "top": 0.1896,
+          "width": 0.5009,
+          "height": 0.6215
+        },
+        "defaultBgColorHex": "#6E552F",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": true,
+        "sortOrder": 22
+      },
+      {
+        "id": "instant_classic_white",
+        "categoryId": "instant",
+        "version": 1,
+        "name": {
+          "vi": "Giấy Lấy liền Trắng",
+          "en": "Instant Crisp White"
+        },
+        "renderMode": "vector",
+        "layoutType": "instantBottom",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#F5F5F4",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": false,
+        "sortOrder": 23
+      },
+      {
+        "id": "paper_warm_mat",
+        "categoryId": "paper",
+        "version": 1,
+        "name": {
+          "vi": "Giấy Mỹ thuật Ngà",
+          "en": "Matte Ivory Paper"
+        },
+        "renderMode": "vector",
+        "layoutType": "paperMatte",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#ECE8DE",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": true,
+        "sortOrder": 24
+      },
+      {
+        "id": "photobooth_single_strip",
+        "categoryId": "photobooth",
+        "version": 1,
+        "name": {
+          "vi": "Khung Buồng chụp Đơn",
+          "en": "Solo Booth Ticket"
+        },
+        "renderMode": "vector",
+        "layoutType": "boothSingle",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#242424",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": true,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": false,
+        "sortOrder": 25
+      },
+      {
+        "id": "window_minimal_frame",
+        "categoryId": "window",
+        "version": 1,
+        "name": {
+          "vi": "Cửa sổ Tối giản",
+          "en": "Minimal Pane"
+        },
+        "renderMode": "vector",
+        "layoutType": "windowPane",
+        "overlayUrl": null,
+        "thumbUrl": null,
+        "overlaySha256": null,
+        "sizeBytes": 0,
+        "photoWindowNormalized": null,
+        "defaultBgColorHex": "#E8E5DC",
+        "slotCount": 1,
+        "supportsColorDots": false,
+        "supportsCaption": true,
+        "supportsBorderMeta": false,
+        "supportsPalette": false,
+        "supportsExif": false,
+        "isPro": false,
+        "sortOrder": 26
       }
     ]
   }
