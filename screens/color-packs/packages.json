@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29T13:52:54Z",
+    "updatedAt": "2026-12-05T15:32:34Z",
     "packages": [
       {
         "id": "misty_400h",
@@ -21,7 +21,6 @@
         "cardColorHex": "#CAD8D6",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/misty_400h/cover.webp",
         "presetCount": 10,
-        "downloadsCount": 8900,
         "download": {
           "format": "zip",
           "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/misty_400h/misty_400h_v2.zip",
@@ -47,7 +46,6 @@
         "cardColorHex": "#D8CFC0",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/saigon_vintage/cover.webp",
         "presetCount": 3,
-        "downloadsCount": 4700,
         "download": {
           "format": "json",
           "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/saigon_vintage/manifest_v1.json",
@@ -73,7 +71,6 @@
         "cardColorHex": "#E5C9BE",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/pastel_nostalgia/cover.webp",
         "presetCount": 2,
-        "downloadsCount": 6100,
         "download": {
           "format": "json",
           "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/pastel_nostalgia/manifest_v1.json",
@@ -99,7 +96,6 @@
         "cardColorHex": "#F8E387",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/amber_gold_400/cover.webp",
         "presetCount": 12,
-        "downloadsCount": 6100,
         "download": {
           "format": "zip",
           "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/amber_gold_400/amber_gold_400_v1.zip",
@@ -127,7 +123,6 @@
         "cardColorHex": "#D8C8B4",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/cover.webp",
         "presetCount": 10,
-        "downloadsCount": 0,
         "download": {
           "format": "zip",
           "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/passport_10_v1.zip",

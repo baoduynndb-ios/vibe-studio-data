@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-28T13:03:40Z",
+    "updatedAt": "2026-12-05T15:32:34Z",
     "sectionTitle": {
       "vi": "Bộ màu nổi bật",
       "en": "Featured Packs"
@@ -21,8 +21,7 @@
         "isPro": false,
         "cardColorHex": "#F8E387",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/amber_gold_400/cover.webp",
-        "presetCount": 12,
-        "downloadsCount": 6100
+        "presetCount": 12
       },
       {
         "id": "misty_400h",
@@ -37,8 +36,7 @@
         "isPro": true,
         "cardColorHex": "#CAD8D6",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/misty_400h/cover.webp",
-        "presetCount": 10,
-        "downloadsCount": 8900
+        "presetCount": 10
       },
       {
         "id": "saigon_vintage_presets",
@@ -53,8 +51,7 @@
         "isPro": false,
         "cardColorHex": "#D8CFC0",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/saigon_vintage/cover.webp",
-        "presetCount": 3,
-        "downloadsCount": 4700
+        "presetCount": 3
       },
       {
         "id": "pastel_nostalgia",
@@ -69,8 +66,7 @@
         "isPro": false,
         "cardColorHex": "#E5C9BE",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/pastel_nostalgia/cover.webp",
-        "presetCount": 2,
-        "downloadsCount": 6100
+        "presetCount": 2
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29T13:52:54Z",
+    "updatedAt": "2026-12-05T15:32:34Z",
     "packDetails": [
       {
         "id": "misty_400h",
@@ -16,7 +16,6 @@
         "cardColorHex": "#CAD8D6",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/misty_400h/cover.webp",
         "presetCount": 10,
-        "downloadsCount": 8900,
         "story": {
           "vi": [
             "Misty 400H tái hiện sắc xanh sương mát dịu cùng vùng sáng trong trẻo, mang lại cảm giác nhẹ nhàng tinh tế như những thước phim chụp buổi sáng nhiều mây.",
@@ -121,7 +120,6 @@
         "cardColorHex": "#D8CFC0",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/saigon_vintage/cover.webp",
         "presetCount": 3,
-        "downloadsCount": 4700,
         "story": {
           "vi": [
             "Saigon Vintage là bộ công thức màu thuần thông số kết hợp Tone Curves tinh chỉnh riêng cho không khí phố chiều, quán cà phê và ánh đèn vàng hoài cổ.",
@@ -384,7 +382,6 @@
         "cardColorHex": "#E5C9BE",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/pastel_nostalgia/cover.webp",
         "presetCount": 2,
-        "downloadsCount": 6100,
         "story": {
           "vi": [
             "Pastel Nostalgia mang bảng màu phấn ngọt dịu với độ tương phản mềm mại và vùng tối nâng nhẹ gợi nhớ những khung hình điện ảnh thập niên cũ.",
@@ -582,7 +579,6 @@
         "cardColorHex": "#DFA85B",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/amber_gold_400/cover.webp",
         "presetCount": 12,
-        "downloadsCount": 6100,
         "story": {
           "vi": [
             "Lưu giữ trọn vẹn vẻ ấm áp của nắng chiều với bộ màu Amber Gold 400. Lấy cảm hứng từ nhũ tương phim ấm cổ điển, bộ màu mang lại sắc vàng hổ phách giàu chiều sâu và giữ màu da tự nhiên.",
@@ -740,7 +736,6 @@
         "cardColorHex": "#D8C8B4",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/cover.webp",
         "presetCount": 10,
-        "downloadsCount": 0,
         "story": {
           "vi": [
             "Passport 10 gói gọn 10 sắc màu đặc trưng từ Việt Nam, Đông Á đến Châu Âu — từ nắng nhiệt đới, nét kem mịn Hàn-Nhật đến chất phim hoài cổ Paris, Moscow và Địa Trung Hải.",
