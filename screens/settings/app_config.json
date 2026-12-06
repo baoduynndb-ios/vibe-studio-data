@@ -1,12 +1,12 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T08:58:00Z",
+    "updatedAt": "2026-12-06T01:48:00Z",
     "links": {
-      "privacyPolicyUrl": "https://vibestudio.app/privacy",
-      "termsOfServiceUrl": "https://vibestudio.app/terms",
+      "privacyPolicyUrl": "https://vibe-studio-cccb2.web.app/privacy",
+      "termsOfServiceUrl": "https://vibe-studio-cccb2.web.app/terms",
       "appStoreUrl": "https://apps.apple.com/app/id0000000000",
-      "supportEmail": "support@vibestudio.app"
+      "supportEmail": ""
     },
     "community": {
       "socialHashtag": "#VIBESTUDIO",
