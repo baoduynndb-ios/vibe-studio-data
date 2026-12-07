@@ -1,133 +1,32 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T15:32:34Z",
+    "updatedAt": "2026-12-07T15:51:00Z",
     "packages": [
       {
-        "id": "misty_400h",
-        "code": "#MS",
-        "name": "MISTY 400H",
+        "id": "ivory_wedding",
+        "code": "#WD",
+        "name": "IVORY WEDDING",
         "packType": "lut",
-        "version": 2,
+        "version": 1,
         "minAppVersion": "1.0.0",
         "sortOrder": 1,
         "isActive": true,
         "isPro": true,
         "badge": "VIBE",
         "moods": [
-          "cool",
-          "natural"
-        ],
-        "cardColorHex": "#CAD8D6",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/misty_400h/cover.webp",
-        "presetCount": 10,
-        "download": {
-          "format": "zip",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/misty_400h/misty_400h_v2.zip",
-          "sizeBytes": 0,
-          "sha256": "<PENDING_LUT_FILES>"
-        }
-      },
-      {
-        "id": "saigon_vintage_presets",
-        "code": "#VN",
-        "name": "SAIGON VINTAGE",
-        "packType": "preset",
-        "version": 1,
-        "minAppVersion": "1.0.0",
-        "sortOrder": 2,
-        "isActive": true,
-        "isPro": false,
-        "badge": "VIBE",
-        "moods": [
-          "warm",
-          "vintage"
-        ],
-        "cardColorHex": "#D8CFC0",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/saigon_vintage/cover.webp",
-        "presetCount": 3,
-        "download": {
-          "format": "json",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/saigon_vintage/manifest_v1.json",
-          "sizeBytes": 4480,
-          "sha256": "022661c40572b0bfdbb5f0c390e45a28f75d76978380be64673e1450baadb454"
-        }
-      },
-      {
-        "id": "pastel_nostalgia",
-        "code": "#PN",
-        "name": "PASTEL NOSTALGIA",
-        "packType": "preset",
-        "version": 1,
-        "minAppVersion": "1.0.0",
-        "sortOrder": 3,
-        "isActive": true,
-        "isPro": false,
-        "badge": "VIBE",
-        "moods": [
-          "natural",
-          "experimental"
-        ],
-        "cardColorHex": "#E5C9BE",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/pastel_nostalgia/cover.webp",
-        "presetCount": 2,
-        "download": {
-          "format": "json",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/pastel_nostalgia/manifest_v1.json",
-          "sizeBytes": 3285,
-          "sha256": "ec4acafd6bf78c66c7a1691a7714bc75a3ebe183e4765e26e50d5e2f3fbc8c81"
-        }
-      },
-      {
-        "id": "amber_gold_400",
-        "code": "#AG",
-        "name": "AMBER GOLD 400",
-        "packType": "lut",
-        "version": 1,
-        "minAppVersion": "1.0.0",
-        "sortOrder": 4,
-        "isActive": true,
-        "isPro": false,
-        "badge": "VIBE",
-        "moods": [
-          "warm",
-          "vintage"
-        ],
-        "cardColorHex": "#F8E387",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/amber_gold_400/cover.webp",
-        "presetCount": 12,
-        "download": {
-          "format": "zip",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/amber_gold_400/amber_gold_400_v1.zip",
-          "sizeBytes": 0,
-          "sha256": "<PENDING_LUT_FILES>"
-        }
-      },
-      {
-        "id": "passport_10",
-        "code": "#PS",
-        "name": "PASSPORT 10",
-        "packType": "lut",
-        "version": 1,
-        "minAppVersion": "1.0.0",
-        "sortOrder": 5,
-        "isActive": true,
-        "isPro": false,
-        "badge": "VIBE",
-        "moods": [
-          "warm",
-          "cool",
           "vintage",
-          "natural"
+          "natural",
+          "warm"
         ],
-        "cardColorHex": "#D8C8B4",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/cover.webp",
+        "cardColorHex": "#EAE0D5",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/cover.webp",
         "presetCount": 10,
         "download": {
           "format": "zip",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/passport_10_v1.zip",
-          "sizeBytes": 1663308,
-          "sha256": "a868e1b3dc12db9cae3c4b82b0270234e15559b27d46ba88622b130e1b81b40d"
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/ivory_wedding_v1.zip",
+          "sizeBytes": 1829197,
+          "sha256": "d172cf7d5c0e41dae86be7d976040cc68c6f86ab4f171fb6eba491832673d32b"
         }
       }
     ]

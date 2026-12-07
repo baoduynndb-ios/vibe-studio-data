@@ -1,0 +1,5 @@
+# Local LUT curation tools & backups (keep repo clean for app data)
+lut_curator.html
+lut_report.html
+lut_registry.json
+backups/

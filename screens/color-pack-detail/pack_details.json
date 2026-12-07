@@ -1,827 +1,46 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T15:32:34Z",
+    "updatedAt": "2026-12-07T15:51:00Z",
     "packDetails": [
       {
-        "id": "misty_400h",
-        "code": "#MS",
-        "name": "MISTY 400H",
+        "id": "ivory_wedding",
+        "code": "#WD",
+        "name": "IVORY WEDDING",
         "packType": "lut",
-        "version": 2,
+        "version": 1,
         "minAppVersion": "1.0.0",
         "isActive": true,
         "isPro": true,
         "badge": "VIBE",
-        "cardColorHex": "#CAD8D6",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/misty_400h/cover.webp",
+        "cardColorHex": "#EAE0D5",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/cover.webp",
         "presetCount": 10,
         "story": {
           "vi": [
-            "Misty 400H tái hiện sắc xanh sương mát dịu cùng vùng sáng trong trẻo, mang lại cảm giác nhẹ nhàng tinh tế như những thước phim chụp buổi sáng nhiều mây.",
-            "Tông xanh lam trầm ổn kết hợp sắc da thanh thoát giúp ảnh ngoại cảnh, rừng thông và phố mưa trở nên có chiều sâu điện ảnh."
+            "Ivory Wedding gói gọn 10 sắc màu cưới trong trẻo và vượt thời gian — giữ sắc trắng váy cưới tinh khôi, làn da hồng mịn và tán lá xanh dịu nhẹ dưới nắng tự nhiên.",
+            "Mỗi màu LUT được tinh chỉnh highlight mềm mại cùng độ hạt film vừa phải, lý tưởng cho ảnh lễ đường, tiệc cưới ngoài trời, chân dung đôi và lookbook nàng thơ."
           ],
           "en": [
-            "Misty 400H recreates cool misty greens with airy highlights, bringing a calm, delicate feel reminiscent of overcast morning film frames.",
-            "Balanced cyan shadows paired with clean skin tones give outdoor portraits, forest roads, and rainy streets quiet cinematic depth."
+            "Ivory Wedding brings together 10 timeless bridal color grades—preserving crisp gown whites, luminous skin tones, and soft, natural foliage greens in daylight or candlelight.",
+            "Each LUT features gentle highlight roll-off and delicate film grain, crafted for ceremonies, garden receptions, couple portraits, and romantic editorial stories."
           ]
         },
         "download": {
           "format": "zip",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/misty_400h/misty_400h_v2.zip",
-          "sizeBytes": 0,
-          "sha256": "<PENDING_LUT_FILES>"
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/ivory_wedding_v1.zip",
+          "sizeBytes": 1829197,
+          "sha256": "d172cf7d5c0e41dae86be7d976040cc68c6f86ab4f171fb6eba491832673d32b"
         },
         "preview": {
-          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/misty_400h/cover.webp",
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/cover.webp",
           "presets": [
             {
-              "id": "ms_02",
-              "code": "#MS 02",
-              "name": "PINE FOG",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/misty_400h/luts/ms_02.png",
-              "defaultIntensity": 1.0,
-              "adjustments": {
-                "exposure": 0.02,
-                "contrast": -0.02,
-                "saturation": 0.0,
-                "temperature": -0.08,
-                "tint": -0.02,
-                "vignette": 0.08
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    10
-                  ],
-                  [
-                    255,
-                    252
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    4
-                  ],
-                  [
-                    128,
-                    132
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    8
-                  ],
-                  [
-                    128,
-                    134
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.18,
-                "fade": 0.06
-              }
-            }
-          ]
-        }
-      },
-      {
-        "id": "saigon_vintage_presets",
-        "code": "#VN",
-        "name": "SAIGON VINTAGE",
-        "packType": "preset",
-        "version": 1,
-        "minAppVersion": "1.0.0",
-        "isActive": true,
-        "isPro": false,
-        "badge": "VIBE",
-        "cardColorHex": "#D8CFC0",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/saigon_vintage/cover.webp",
-        "presetCount": 3,
-        "story": {
-          "vi": [
-            "Saigon Vintage là bộ công thức màu thuần thông số kết hợp Tone Curves tinh chỉnh riêng cho không khí phố chiều, quán cà phê và ánh đèn vàng hoài cổ.",
-            "Dung lượng siêu nhẹ chỉ vài KB, tải tức thì không cần file LUT rời và cho phép tinh chỉnh lại từng thanh trượt mượt mà trong Darkroom."
-          ],
-          "en": [
-            "Saigon Vintage is a pure parametric preset pack with handcrafted Tone Curves tailored for late-afternoon streets, heritage cafes, and warm tungsten glow.",
-            "Ultra-lightweight at just a few kilobytes, it installs instantaneously with no LUT files required and stays fully tweakable inside Darkroom."
-          ]
-        },
-        "download": {
-          "format": "json",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/saigon_vintage/manifest_v1.json",
-          "sizeBytes": 4480,
-          "sha256": "022661c40572b0bfdbb5f0c390e45a28f75d76978380be64673e1450baadb454"
-        },
-        "preview": {
-          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/saigon_vintage/cover.webp",
-          "presets": [
-            {
-              "id": "vn_01",
-              "code": "#VN 01",
-              "name": "GOLDEN ALLEY",
-              "lutUrl": null,
-              "defaultIntensity": 1.0,
-              "adjustments": {
-                "exposure": 0.04,
-                "contrast": 0.1,
-                "saturation": 0.1,
-                "temperature": 0.12,
-                "tint": 0.02,
-                "vignette": 0.15
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    12
-                  ],
-                  [
-                    64,
-                    58
-                  ],
-                  [
-                    192,
-                    202
-                  ],
-                  [
-                    255,
-                    246
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    128,
-                    134
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    16
-                  ],
-                  [
-                    128,
-                    122
-                  ],
-                  [
-                    255,
-                    238
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.2,
-                "fade": 0.05
-              }
-            },
-            {
-              "id": "vn_02",
-              "code": "#VN 02",
-              "name": "TUNGSTEN CAFE",
-              "lutUrl": null,
-              "defaultIntensity": 1.0,
-              "adjustments": {
-                "exposure": -0.05,
-                "contrast": 0.14,
-                "saturation": 0.06,
-                "temperature": 0.18,
-                "tint": 0.04,
-                "vignette": 0.2
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    16
-                  ],
-                  [
-                    70,
-                    62
-                  ],
-                  [
-                    190,
-                    198
-                  ],
-                  [
-                    255,
-                    242
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    6
-                  ],
-                  [
-                    128,
-                    136
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    128,
-                    126
-                  ],
-                  [
-                    255,
-                    250
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    10
-                  ],
-                  [
-                    128,
-                    114
-                  ],
-                  [
-                    255,
-                    230
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.28,
-                "fade": 0.08
-              }
-            },
-            {
-              "id": "vn_08",
-              "code": "#VN 08",
-              "name": "QUIET MONO",
-              "lutUrl": null,
-              "defaultIntensity": 1.0,
-              "adjustments": {
-                "exposure": 0.0,
-                "contrast": 0.24,
-                "saturation": -1.0,
-                "temperature": 0.0,
-                "tint": 0.0,
-                "vignette": 0.22
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    10
-                  ],
-                  [
-                    72,
-                    56
-                  ],
-                  [
-                    184,
-                    206
-                  ],
-                  [
-                    255,
-                    248
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.35,
-                "fade": 0.08
-              }
-            }
-          ]
-        }
-      },
-      {
-        "id": "pastel_nostalgia",
-        "code": "#PN",
-        "name": "PASTEL NOSTALGIA",
-        "packType": "preset",
-        "version": 1,
-        "minAppVersion": "1.0.0",
-        "isActive": true,
-        "isPro": false,
-        "badge": "VIBE",
-        "cardColorHex": "#E5C9BE",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/pastel_nostalgia/cover.webp",
-        "presetCount": 2,
-        "story": {
-          "vi": [
-            "Pastel Nostalgia mang bảng màu phấn ngọt dịu với độ tương phản mềm mại và vùng tối nâng nhẹ gợi nhớ những khung hình điện ảnh thập niên cũ.",
-            "Lý tưởng cho ảnh biển nắng gắt, kiến trúc sắc màu và những khoảnh khắc đời thường cần sự nhẹ nhàng, tươi sáng."
-          ],
-          "en": [
-            "Pastel Nostalgia pairs a soft pastel palette with gentle contrast and delicately lifted shadows inspired by timeless storybook cinema.",
-            "Ideal for bright coastal afternoons, colorful architecture, and everyday moments that call for an airy, cheerful tone."
-          ]
-        },
-        "download": {
-          "format": "json",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/pastel_nostalgia/manifest_v1.json",
-          "sizeBytes": 3285,
-          "sha256": "ec4acafd6bf78c66c7a1691a7714bc75a3ebe183e4765e26e50d5e2f3fbc8c81"
-        },
-        "preview": {
-          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/pastel_nostalgia/cover.webp",
-          "presets": [
-            {
-              "id": "pn_01",
-              "code": "#PN 01",
-              "name": "SUNNY PAVILION",
-              "lutUrl": null,
-              "defaultIntensity": 1.0,
-              "adjustments": {
-                "exposure": 0.1,
-                "contrast": -0.06,
-                "saturation": 0.08,
-                "temperature": 0.1,
-                "tint": 0.03,
-                "vignette": 0.06
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    18
-                  ],
-                  [
-                    64,
-                    72
-                  ],
-                  [
-                    192,
-                    204
-                  ],
-                  [
-                    255,
-                    250
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    8
-                  ],
-                  [
-                    128,
-                    134
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    6
-                  ],
-                  [
-                    128,
-                    130
-                  ],
-                  [
-                    255,
-                    252
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    14
-                  ],
-                  [
-                    128,
-                    126
-                  ],
-                  [
-                    255,
-                    244
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.14,
-                "fade": 0.1
-              }
-            },
-            {
-              "id": "pn_03",
-              "code": "#PN 03",
-              "name": "COASTAL PASTEL",
-              "lutUrl": null,
-              "defaultIntensity": 1.0,
-              "adjustments": {
-                "exposure": 0.08,
-                "contrast": -0.04,
-                "saturation": 0.05,
-                "temperature": -0.06,
-                "tint": 0.02,
-                "vignette": 0.08
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    16
-                  ],
-                  [
-                    64,
-                    68
-                  ],
-                  [
-                    192,
-                    200
-                  ],
-                  [
-                    255,
-                    248
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    4
-                  ],
-                  [
-                    128,
-                    126
-                  ],
-                  [
-                    255,
-                    250
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    8
-                  ],
-                  [
-                    128,
-                    132
-                  ],
-                  [
-                    255,
-                    254
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    18
-                  ],
-                  [
-                    128,
-                    136
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.12,
-                "fade": 0.08
-              }
-            }
-          ]
-        }
-      },
-      {
-        "id": "amber_gold_400",
-        "code": "#AG",
-        "name": "AMBER GOLD 400",
-        "packType": "lut",
-        "version": 1,
-        "minAppVersion": "1.0.0",
-        "isActive": true,
-        "isPro": false,
-        "badge": "VIBE",
-        "cardColorHex": "#DFA85B",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/amber_gold_400/cover.webp",
-        "presetCount": 12,
-        "story": {
-          "vi": [
-            "Lưu giữ trọn vẹn vẻ ấm áp của nắng chiều với bộ màu Amber Gold 400. Lấy cảm hứng từ nhũ tương phim ấm cổ điển, bộ màu mang lại sắc vàng hổ phách giàu chiều sâu và giữ màu da tự nhiên.",
-            "Amber Gold 400 nổi bật với dải chuyển sáng mượt mà và độ trong trẻo hài hòa, phù hợp cho cả ảnh chân dung đời thường lẫn khung cảnh du lịch ngoài trời."
-          ],
-          "en": [
-            "Capture the golden warmth of late-afternoon light with the Amber Gold 400 color pack. Inspired by classic warm emulsions, it delivers rich amber tones while keeping skin rendering natural.",
-            "Known for smooth highlight roll-off and balanced clarity, Amber Gold 400 works effortlessly across both editorial portraits and sunlit travel landscapes."
-          ]
-        },
-        "download": {
-          "format": "zip",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/amber_gold_400/amber_gold_400_v1.zip",
-          "sizeBytes": 0,
-          "sha256": "<PENDING_LUT_FILES>"
-        },
-        "preview": {
-          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/image-data-vibe/main/packs/amber_gold_400/cover.webp",
-          "presets": [
-            {
-              "id": "ag_01",
-              "code": "#AG 01",
-              "name": "GOLDEN HOUR",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/amber_gold_400/luts/ag_01.png",
-              "defaultIntensity": 1.0,
-              "adjustments": {
-                "exposure": 0.0,
-                "contrast": 0.0,
-                "saturation": 0.0,
-                "temperature": 0.0,
-                "tint": 0.0,
-                "vignette": 0.0
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.0,
-                "fade": 0.0
-              }
-            },
-            {
-              "id": "ag_04",
-              "code": "#AG 04",
-              "name": "SUNSET COAST",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/amber_gold_400/luts/ag_04.png",
+              "id": "wd_01",
+              "code": "#WD 01",
+              "name": "BRIDAL IVORY",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_01.png",
               "defaultIntensity": 0.85,
-              "adjustments": {
-                "exposure": 0.02,
-                "contrast": 0.06,
-                "saturation": 0.05,
-                "temperature": 0.08,
-                "tint": 0.0,
-                "vignette": 0.12
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    8
-                  ],
-                  [
-                    255,
-                    250
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.25,
-                "fade": 0.06
-              }
-            }
-          ]
-        }
-      },
-      {
-        "id": "passport_10",
-        "code": "#PS",
-        "name": "PASSPORT 10",
-        "packType": "lut",
-        "version": 1,
-        "minAppVersion": "1.0.0",
-        "isActive": true,
-        "isPro": false,
-        "badge": "VIBE",
-        "cardColorHex": "#D8C8B4",
-        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/cover.webp",
-        "presetCount": 10,
-        "story": {
-          "vi": [
-            "Passport 10 gói gọn 10 sắc màu đặc trưng từ Việt Nam, Đông Á đến Châu Âu — từ nắng nhiệt đới, nét kem mịn Hàn-Nhật đến chất phim hoài cổ Paris, Moscow và Địa Trung Hải.",
-            "Mỗi màu ảnh được cân chỉnh sẵn dải sáng, vùng da và tách lớp HSL để giữ chi tiết tự nhiên khi lướt chọn nhanh trong Darkroom hoặc chỉnh sâu từng thanh trượt."
-          ],
-          "en": [
-            "Passport 10 brings together 10 signature color grades across Vietnam, East Asia, and Europe—from tropical warmth and airy Seoul-Kyoto tones to classic Parisian, Moscow, and Mediterranean cinema looks.",
-            "Each LUT is calibrated with balanced highlight roll-off, natural skin rendering, and refined HSL separation for effortless one-tap previews or fine-tuned edits inside Darkroom."
-          ]
-        },
-        "download": {
-          "format": "zip",
-          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/passport_10_v1.zip",
-          "sizeBytes": 1663308,
-          "sha256": "a868e1b3dc12db9cae3c4b82b0270234e15559b27d46ba88622b130e1b81b40d"
-        },
-        "preview": {
-          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/cover.webp",
-          "presets": [
-            {
-              "id": "ps_01",
-              "code": "#PS 01",
-              "name": "VIETNAM HERITAGE",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_01.png",
-              "defaultIntensity": 0.9,
-              "adjustments": {
-                "exposure": 0.0,
-                "contrast": 0.0,
-                "saturation": 0.0,
-                "temperature": 0.0,
-                "tint": 0.0,
-                "vignette": 0.08
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.14,
-                "fade": 0.0
-              }
-            },
-            {
-              "id": "ps_02",
-              "code": "#PS 02",
-              "name": "SEOUL CLEAN",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_02.png",
-              "defaultIntensity": 0.9,
               "adjustments": {
                 "exposure": 0.0,
                 "contrast": 0.0,
@@ -878,133 +97,11 @@
               }
             },
             {
-              "id": "ps_03",
-              "code": "#PS 03",
-              "name": "KYOTO AIRY",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_03.png",
-              "defaultIntensity": 0.9,
-              "adjustments": {
-                "exposure": 0.0,
-                "contrast": 0.0,
-                "saturation": 0.0,
-                "temperature": 0.0,
-                "tint": 0.0,
-                "vignette": 0.04
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.12,
-                "fade": 0.0
-              }
-            },
-            {
-              "id": "ps_04",
-              "code": "#PS 04",
-              "name": "ORIENT CINEMA",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_04.png",
+              "id": "wd_02",
+              "code": "#WD 02",
+              "name": "CHAPEL LIGHT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_02.png",
               "defaultIntensity": 0.85,
-              "adjustments": {
-                "exposure": 0.0,
-                "contrast": 0.0,
-                "saturation": 0.0,
-                "temperature": 0.0,
-                "tint": 0.0,
-                "vignette": 0.16
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.18,
-                "fade": 0.0
-              }
-            },
-            {
-              "id": "ps_05",
-              "code": "#PS 05",
-              "name": "SWISS ALPINE",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_05.png",
-              "defaultIntensity": 0.9,
               "adjustments": {
                 "exposure": 0.0,
                 "contrast": 0.0,
@@ -1056,206 +153,23 @@
                 ]
               },
               "analog": {
-                "grain": 0.06,
+                "grain": 0.08,
                 "fade": 0.0
               }
             },
             {
-              "id": "ps_06",
-              "code": "#PS 06",
-              "name": "PARIS CHIC",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_06.png",
-              "defaultIntensity": 0.9,
+              "id": "wd_03",
+              "code": "#WD 03",
+              "name": "CHAMPAGNE SILK",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_03.png",
+              "defaultIntensity": 0.85,
               "adjustments": {
                 "exposure": 0.0,
                 "contrast": 0.0,
                 "saturation": 0.0,
                 "temperature": 0.0,
                 "tint": 0.0,
-                "vignette": 0.08
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.14,
-                "fade": 0.0
-              }
-            },
-            {
-              "id": "ps_07",
-              "code": "#PS 07",
-              "name": "MOSCOW FILM",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_07.png",
-              "defaultIntensity": 0.9,
-              "adjustments": {
-                "exposure": 0.0,
-                "contrast": 0.0,
-                "saturation": 0.0,
-                "temperature": 0.0,
-                "tint": 0.0,
-                "vignette": 0.18
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.22,
-                "fade": 0.0
-              }
-            },
-            {
-              "id": "ps_08",
-              "code": "#PS 08",
-              "name": "ITALIAN RIVIERA",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_08.png",
-              "defaultIntensity": 0.9,
-              "adjustments": {
-                "exposure": 0.0,
-                "contrast": 0.0,
-                "saturation": 0.0,
-                "temperature": 0.0,
-                "tint": 0.0,
-                "vignette": 0.1
-              },
-              "toneCurves": {
-                "master": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "red": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "green": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ],
-                "blue": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    255,
-                    255
-                  ]
-                ]
-              },
-              "analog": {
-                "grain": 0.14,
-                "fade": 0.0
-              }
-            },
-            {
-              "id": "ps_09",
-              "code": "#PS 09",
-              "name": "AEGEAN BLUE",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_09.png",
-              "defaultIntensity": 0.9,
-              "adjustments": {
-                "exposure": 0.0,
-                "contrast": 0.0,
-                "saturation": 0.0,
-                "temperature": 0.0,
-                "tint": 0.0,
-                "vignette": 0.0
+                "vignette": 0.05
               },
               "toneCurves": {
                 "master": [
@@ -1305,18 +219,18 @@
               }
             },
             {
-              "id": "ps_10",
-              "code": "#PS 10",
-              "name": "LONDON SLATE",
-              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/passport_10/luts/ps_10.png",
-              "defaultIntensity": 0.9,
+              "id": "wd_04",
+              "code": "#WD 04",
+              "name": "GARDEN VOW",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_04.png",
+              "defaultIntensity": 0.85,
               "adjustments": {
                 "exposure": 0.0,
                 "contrast": 0.0,
                 "saturation": 0.0,
                 "temperature": 0.0,
                 "tint": 0.0,
-                "vignette": 0.14
+                "vignette": 0.05
               },
               "toneCurves": {
                 "master": [
@@ -1361,7 +275,373 @@
                 ]
               },
               "analog": {
-                "grain": 0.16,
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "wd_05",
+              "code": "#WD 05",
+              "name": "ROSE VEIL",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_05.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.05
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "wd_06",
+              "code": "#WD 06",
+              "name": "TIMELESS GRACE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_06.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.05
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "wd_07",
+              "code": "#WD 07",
+              "name": "SOFT LINEN",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_07.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.05
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "wd_08",
+              "code": "#WD 08",
+              "name": "GOLDEN RECEPTION",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_08.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.05
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "wd_09",
+              "code": "#WD 09",
+              "name": "VELVET ALTAR",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_09.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.05
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "wd_10",
+              "code": "#WD 10",
+              "name": "ETERNAL BLUSH",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/luts/wd_10.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.05
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
                 "fade": 0.0
               }
             }
