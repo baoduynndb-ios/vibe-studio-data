@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T15:51:00Z",
+    "updatedAt": "2026-12-08T02:20:56Z",
     "packages": [
       {
         "id": "ivory_wedding",
@@ -27,6 +27,32 @@
           "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/ivory_wedding_v1.zip",
           "sizeBytes": 1829197,
           "sha256": "d172cf7d5c0e41dae86be7d976040cc68c6f86ab4f171fb6eba491832673d32b"
+        }
+      },
+      {
+        "id": "hong_kong_1997",
+        "code": "#HK",
+        "name": "HONG KONG 1997",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 2,
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "moods": [
+          "natural",
+          "warm",
+          "vintage"
+        ],
+        "cardColorHex": "#C98A70",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/cover.webp",
+        "presetCount": 10,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/hong_kong_1997_v1.zip",
+          "sizeBytes": 1975922,
+          "sha256": "b873a9deefb8732e32cdf1c0cb2f4dea98b5955183b1442404e67052ec332237"
         }
       }
     ]

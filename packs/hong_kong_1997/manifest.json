@@ -1,0 +1,638 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "pack": {
+      "id": "hong_kong_1997",
+      "code": "#HK",
+      "name": "HONG KONG 1997",
+      "packType": "lut",
+      "source": "downloaded",
+      "version": 1,
+      "badge": "VIBE",
+      "cardColorHex": "#C98A70",
+      "coverFile": "cover.webp"
+    },
+    "presets": [
+      {
+        "id": "hk_01",
+        "code": "HK1",
+        "name": "KOWLOON NIGHT",
+        "category": "natural",
+        "lutFile": "luts/hk_01.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "hk_02",
+        "code": "HK2",
+        "name": "CHUNGKING EXPRESS",
+        "category": "warm",
+        "lutFile": "luts/hk_02.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "hk_03",
+        "code": "HK3",
+        "name": "JADE CORRIDOR",
+        "category": "vintage",
+        "lutFile": "luts/hk_03.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "hk_04",
+        "code": "HK4",
+        "name": "VICTORIA HARBOR",
+        "category": "natural",
+        "lutFile": "luts/hk_04.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "hk_05",
+        "code": "HK5",
+        "name": "NEON RAIN",
+        "category": "vintage",
+        "lutFile": "luts/hk_05.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "hk_06",
+        "code": "HK6",
+        "name": "MIDNIGHT TRAM",
+        "category": "vintage",
+        "lutFile": "luts/hk_06.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "hk_07",
+        "code": "HK7",
+        "name": "AMBER ALLEY",
+        "category": "vintage",
+        "lutFile": "luts/hk_07.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "hk_08",
+        "code": "HK8",
+        "name": "MONG KOK FLASH",
+        "category": "natural",
+        "lutFile": "luts/hk_08.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "hk_09",
+        "code": "HK9",
+        "name": "RETRO FERRY",
+        "category": "vintage",
+        "lutFile": "luts/hk_09.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "hk_10",
+        "code": "HK10",
+        "name": "CINEMA 97",
+        "category": "vintage",
+        "lutFile": "luts/hk_10.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.14
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.18,
+          "fade": 0.0
+        }
+      }
+    ]
+  }
+}

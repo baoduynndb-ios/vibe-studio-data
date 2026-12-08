@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T15:51:00Z",
+    "updatedAt": "2026-12-08T02:20:56Z",
     "packDetails": [
       {
         "id": "ivory_wedding",
@@ -642,6 +642,651 @@
               },
               "analog": {
                 "grain": 0.08,
+                "fade": 0.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "hong_kong_1997",
+        "code": "#HK",
+        "name": "HONG KONG 1997",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "cardColorHex": "#C98A70",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/cover.webp",
+        "presetCount": 10,
+        "story": {
+          "vi": [
+            "Hong Kong 1997 tái hiện chất điện ảnh hoài cổ đặc trưng của thập niên 90 — vùng tối ngả xanh ngọc trầm lắng hòa quyện cùng ánh đèn hổ phách ấm áp và lớp fade mịn màng.",
+            "Lý tưởng cho ảnh đường phố đêm, hành lang cũ, quán ăn đêm, chân dung dưới ánh đèn huỳnh quang và những khung hình đậm chất tự sự."
+          ],
+          "en": [
+            "Hong Kong 1997 captures iconic 90s East Asian cinema—blending lush jade-teal shadows with warm amber highlights and a nostalgic analog fade.",
+            "Built for neon streets, quiet corridors, late-night diners, and moody storytelling portraits under fluorescent and tungsten light."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/hong_kong_1997_v1.zip",
+          "sizeBytes": 1975922,
+          "sha256": "b873a9deefb8732e32cdf1c0cb2f4dea98b5955183b1442404e67052ec332237"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/cover.webp",
+          "presets": [
+            {
+              "id": "hk_01",
+              "code": "#HK 01",
+              "name": "KOWLOON NIGHT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_01.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "hk_02",
+              "code": "#HK 02",
+              "name": "CHUNGKING EXPRESS",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_02.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "hk_03",
+              "code": "#HK 03",
+              "name": "JADE CORRIDOR",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_03.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "hk_04",
+              "code": "#HK 04",
+              "name": "VICTORIA HARBOR",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_04.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "hk_05",
+              "code": "#HK 05",
+              "name": "NEON RAIN",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_05.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "hk_06",
+              "code": "#HK 06",
+              "name": "MIDNIGHT TRAM",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_06.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "hk_07",
+              "code": "#HK 07",
+              "name": "AMBER ALLEY",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_07.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "hk_08",
+              "code": "#HK 08",
+              "name": "MONG KOK FLASH",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_08.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "hk_09",
+              "code": "#HK 09",
+              "name": "RETRO FERRY",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_09.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "hk_10",
+              "code": "#HK 10",
+              "name": "CINEMA 97",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/luts/hk_10.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.14
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.18,
                 "fade": 0.0
               }
             }

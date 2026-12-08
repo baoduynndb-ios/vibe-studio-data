@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T15:51:00Z",
+    "updatedAt": "2026-12-08T02:20:56Z",
     "sectionTitle": {
       "vi": "Bộ màu nổi bật",
       "en": "Featured Packs"
@@ -21,6 +21,21 @@
         "isPro": true,
         "cardColorHex": "#EAE0D5",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/ivory_wedding/cover.webp",
+        "presetCount": 10
+      },
+      {
+        "id": "hong_kong_1997",
+        "code": "#HK",
+        "name": "HONG KONG 1997",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "badge": "VIBE",
+        "featuredOrder": 2,
+        "isActive": true,
+        "isPro": false,
+        "cardColorHex": "#C98A70",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/cover.webp",
         "presetCount": 10
       }
     ]
