@@ -1,0 +1,638 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "pack": {
+      "id": "scenic_horizon",
+      "code": "#SH",
+      "name": "SCENIC HORIZON",
+      "packType": "lut",
+      "source": "downloaded",
+      "version": 1,
+      "badge": "VIBE",
+      "cardColorHex": "#8FB3C9",
+      "coverFile": "cover.webp"
+    },
+    "presets": [
+      {
+        "id": "sh_01",
+        "code": "SH1",
+        "name": "MORNING MIST",
+        "category": "vintage",
+        "lutFile": "luts/sh_01.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sh_02",
+        "code": "SH2",
+        "name": "AZURE COAST",
+        "category": "cool",
+        "lutFile": "luts/sh_02.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sh_03",
+        "code": "SH3",
+        "name": "GOLDEN MEADOW",
+        "category": "warm",
+        "lutFile": "luts/sh_03.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sh_04",
+        "code": "SH4",
+        "name": "CLOUD VALLEY",
+        "category": "vintage",
+        "lutFile": "luts/sh_04.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sh_05",
+        "code": "SH5",
+        "name": "SUNSET RIDGE",
+        "category": "warm",
+        "lutFile": "luts/sh_05.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sh_06",
+        "code": "SH6",
+        "name": "ALPINE BREEZE",
+        "category": "vintage",
+        "lutFile": "luts/sh_06.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sh_07",
+        "code": "SH7",
+        "name": "PASTEL DUSK",
+        "category": "vintage",
+        "lutFile": "luts/sh_07.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sh_08",
+        "code": "SH8",
+        "name": "NORDIC FJORD",
+        "category": "cool",
+        "lutFile": "luts/sh_08.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sh_09",
+        "code": "SH9",
+        "name": "EMERALD PINE",
+        "category": "natural",
+        "lutFile": "luts/sh_09.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "sh_10",
+        "code": "SH10",
+        "name": "BLUE SUMMIT",
+        "category": "vintage",
+        "lutFile": "luts/sh_10.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.06
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.08,
+          "fade": 0.0
+        }
+      }
+    ]
+  }
+}

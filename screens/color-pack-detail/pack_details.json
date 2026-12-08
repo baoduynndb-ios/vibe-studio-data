@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T02:20:56Z",
+    "updatedAt": "2026-12-08T04:17:08Z",
     "packDetails": [
       {
         "id": "ivory_wedding",
@@ -1287,6 +1287,5166 @@
               },
               "analog": {
                 "grain": 0.18,
+                "fade": 0.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "cine_film_35",
+        "code": "#CF",
+        "name": "CINE FILM 35",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "cardColorHex": "#D6B588",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/cover.webp",
+        "presetCount": 10,
+        "story": {
+          "vi": [
+            "Cine Film 35 mang đến 10 sắc phim nhựa 35mm kinh điển với dải sáng mềm mại, màu da ấm áp tự nhiên và độ tương phản giàu chiều sâu.",
+            "Từ nắng trưa vàng dịu đến sắc chiều hoài niệm, mỗi màu đều giữ được chất mộc mạc chân thực của cuộn phim tráng phòng tối."
+          ],
+          "en": [
+            "Cine Film 35 delivers 10 classic 35mm analog stocks with creamy highlight roll-off, organic warm skin tones, and rich tonal depth.",
+            "From soft sunlit afternoons to golden-hour nostalgia, every preset preserves the tactile character of hand-scanned negative film."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/cine_film_35_v1.zip",
+          "sizeBytes": 1595528,
+          "sha256": "42211841e6abd8dd859da5087bdd6ce0775605d9f6ab3fc759853c89a53b2cae"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/cover.webp",
+          "presets": [
+            {
+              "id": "cf_01",
+              "code": "#CF 01",
+              "name": "PORTRAIT 400",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_01.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cf_02",
+              "code": "#CF 02",
+              "name": "GOLD NEGATIVE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_02.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cf_03",
+              "code": "#CF 03",
+              "name": "CLASSIC CHROME",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_03.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cf_04",
+              "code": "#CF 04",
+              "name": "SUPERIA HAZE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_04.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cf_05",
+              "code": "#CF 05",
+              "name": "ANALOG NOON",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_05.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cf_06",
+              "code": "#CF 06",
+              "name": "SOFT GRAIN 200",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_06.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cf_07",
+              "code": "#CF 07",
+              "name": "SUNDAY ROLL",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_07.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cf_08",
+              "code": "#CF 08",
+              "name": "WARM EMULSION",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_08.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cf_09",
+              "code": "#CF 09",
+              "name": "ARCHIVAL 35MM",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_09.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cf_10",
+              "code": "#CF 10",
+              "name": "SUNSET STOCK",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/luts/cf_10.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "scenic_horizon",
+        "code": "#SH",
+        "name": "SCENIC HORIZON",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "cardColorHex": "#8FB3C9",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/cover.webp",
+        "presetCount": 10,
+        "story": {
+          "vi": [
+            "Scenic Horizon mang đến 10 sắc màu phong cảnh giàu cảm xúc — từ sương sớm trong trẻo, biển xanh rực nắng, đồng cỏ hoàng hôn đến sắc núi non Bắc Âu trầm lạnh.",
+            "Được cân chỉnh để làm nổi bật độ sâu bầu trời, mảng cây xanh và ánh chiều tà mà vẫn giữ dải sáng tự nhiên trên mọi chuyến đi."
+          ],
+          "en": [
+            "Scenic Horizon captures 10 expressive landscape grades—from airy morning mist and vivid coastal blues to golden meadows, pastel dusk, and cool Nordic peaks.",
+            "Calibrated to bring out atmospheric skies, lush foliage, and crisp mountain depth while preserving natural dynamic range on every journey."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/scenic_horizon_v1.zip",
+          "sizeBytes": 1380427,
+          "sha256": "43eae0e7df7fe245171f1d9e03ddf15bf101e28435a0a44f583b92a30970342e"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/cover.webp",
+          "presets": [
+            {
+              "id": "sh_01",
+              "code": "#SH 01",
+              "name": "MORNING MIST",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_01.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "sh_02",
+              "code": "#SH 02",
+              "name": "AZURE COAST",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_02.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "sh_03",
+              "code": "#SH 03",
+              "name": "GOLDEN MEADOW",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_03.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "sh_04",
+              "code": "#SH 04",
+              "name": "CLOUD VALLEY",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_04.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "sh_05",
+              "code": "#SH 05",
+              "name": "SUNSET RIDGE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_05.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "sh_06",
+              "code": "#SH 06",
+              "name": "ALPINE BREEZE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_06.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "sh_07",
+              "code": "#SH 07",
+              "name": "PASTEL DUSK",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_07.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "sh_08",
+              "code": "#SH 08",
+              "name": "NORDIC FJORD",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_08.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "sh_09",
+              "code": "#SH 09",
+              "name": "EMERALD PINE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_09.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "sh_10",
+              "code": "#SH 10",
+              "name": "BLUE SUMMIT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/luts/sh_10.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.06
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.08,
+                "fade": 0.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "sunday_brunch",
+        "code": "#BR",
+        "name": "SUNDAY BRUNCH",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "cardColorHex": "#E8C39E",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/cover.webp",
+        "presetCount": 10,
+        "story": {
+          "vi": [
+            "Sunday Brunch tôn lên vẻ tươi ngon, ấm áp của bàn tiệc sáng, tách cà phê và những tia nắng vàng dịu mà vẫn giữ nền trắng sạch mắt.",
+            "Giúp ảnh đồ ăn, bánh ngọt, picnic ngoài trời và góc bếp tại gia trở nên rạng rỡ, đầy sức sống chỉ sau một chạm."
+          ],
+          "en": [
+            "Sunday Brunch elevates food, coffee, and golden morning light with appetizing warm hues while keeping bright plates and linens crisp.",
+            "Crafted for cafés, pastries, sunny picnics, and inviting lifestyle table scenes in a single tap."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/sunday_brunch_v1.zip",
+          "sizeBytes": 1269536,
+          "sha256": "45faa60c0df2522b1ca5fc00f17954ee0b48d860f6d592fb1cb07b1e02035316"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/cover.webp",
+          "presets": [
+            {
+              "id": "br_01",
+              "code": "#BR 01",
+              "name": "HONEY CROISSANT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_01.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "br_02",
+              "code": "#BR 02",
+              "name": "GOLDEN PICNIC",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_02.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "br_03",
+              "code": "#BR 03",
+              "name": "WARM ESPRESSO",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_03.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "br_04",
+              "code": "#BR 04",
+              "name": "PEACH SUNLIGHT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_04.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "br_05",
+              "code": "#BR 05",
+              "name": "CITRUS TABLE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_05.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "br_06",
+              "code": "#BR 06",
+              "name": "SWEET PASTRY",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_06.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "br_07",
+              "code": "#BR 07",
+              "name": "SUNNY PATIO",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_07.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "br_08",
+              "code": "#BR 08",
+              "name": "APRICOT GLOW",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_08.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "br_09",
+              "code": "#BR 09",
+              "name": "FRESH BISTRO",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_09.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "br_10",
+              "code": "#BR 10",
+              "name": "LATE BREAKFAST",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/luts/br_10.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "darkroom_mono",
+        "code": "#BW",
+        "name": "DARKROOM MONO",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "cardColorHex": "#A7ADB5",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/cover.webp",
+        "presetCount": 10,
+        "story": {
+          "vi": [
+            "Darkroom Mono quy tụ 10 sắc đen trắng phòng tối từ đường phố tương phản gắt, xám bạc mịn màng đến tông selenium trầm cổ điển.",
+            "Tôn vinh ánh sáng, bố cục và cảm xúc thuần khiết trong từng khung hình chân dung, kiến trúc và ảnh tư liệu."
+          ],
+          "en": [
+            "Darkroom Mono curates 10 monochrome prints spanning gritty high-contrast street black-and-white, silky silver gelatin, and subtle selenium tones.",
+            "Crafted to spotlight light, shadow, texture, and raw emotion across portraits, architecture, and documentary stories."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/darkroom_mono_v1.zip",
+          "sizeBytes": 586393,
+          "sha256": "a8da0ea312cd53f9e1981ec20bda874d4251c834f495c6f81152c2620b26dab4"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/cover.webp",
+          "presets": [
+            {
+              "id": "bw_01",
+              "code": "#BW 01",
+              "name": "TRI-X 400",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_01.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "bw_02",
+              "code": "#BW 02",
+              "name": "SELENIUM TONE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_02.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "bw_03",
+              "code": "#BW 03",
+              "name": "SILVER GELATIN",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_03.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "bw_04",
+              "code": "#BW 04",
+              "name": "HIGH STREET BW",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_04.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "bw_05",
+              "code": "#BW 05",
+              "name": "SOFT MATTE MONO",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_05.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "bw_06",
+              "code": "#BW 06",
+              "name": "NOIR SHADOW",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_06.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "bw_07",
+              "code": "#BW 07",
+              "name": "FINE GRAIN 100",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_07.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "bw_08",
+              "code": "#BW 08",
+              "name": "DOCUMENTARY",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_08.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "bw_09",
+              "code": "#BW 09",
+              "name": "CHARCOAL PRINT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_09.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "bw_10",
+              "code": "#BW 10",
+              "name": "QUIET MONO",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/luts/bw_10.png",
+              "defaultIntensity": 1.0,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.18
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.24,
+                "fade": 0.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "cuban_street",
+        "code": "#CB",
+        "name": "CUBAN STREET",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "cardColorHex": "#C89B6E",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/cover.webp",
+        "presetCount": 10,
+        "story": {
+          "vi": [
+            "Cuban Street nổi bật với độ tương phản giàu kịch tính, bóng tối sâu chắc và sắc cam-nâu ấm phóng khoáng đậm chất nhiếp ảnh đường phố.",
+            "Mỗi màu tạo lực hút thị giác mạnh mẽ cho kiến trúc nắng gắt, khoảnh khắc đời thường và những chuyến đi khám phá."
+          ],
+          "en": [
+            "Cuban Street pairs bold contrast and deep shadows with rich, sun-baked copper and amber hues rooted in modern street photography.",
+            "Built to make harsh midday architecture, candid urban scenes, and travel frames pop straight out of the camera."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/cuban_street_v1.zip",
+          "sizeBytes": 1751709,
+          "sha256": "794ec319aada00cddc468af5e88ffcfa823a6f97c103b795bcee62844e72d418"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/cover.webp",
+          "presets": [
+            {
+              "id": "cb_01",
+              "code": "#CB 01",
+              "name": "HAVANA NEG",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_01.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cb_02",
+              "code": "#CB 02",
+              "name": "RICOH POSITIVE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_02.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cb_03",
+              "code": "#CB 03",
+              "name": "SUNBAKED WALL",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_03.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cb_04",
+              "code": "#CB 04",
+              "name": "STREET GRIT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_04.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cb_05",
+              "code": "#CB 05",
+              "name": "CUBA 400",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_05.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cb_06",
+              "code": "#CB 06",
+              "name": "COPPER SHADOW",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_06.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cb_07",
+              "code": "#CB 07",
+              "name": "URBAN PUNCH",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_07.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cb_08",
+              "code": "#CB 08",
+              "name": "NOON CONTRAST",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_08.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cb_09",
+              "code": "#CB 09",
+              "name": "CINE BLOCK",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_09.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cb_10",
+              "code": "#CB 10",
+              "name": "RAW SNAP",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/luts/cb_10.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.12
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.16,
+                "fade": 0.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "cocoa_editorial",
+        "code": "#CC",
+        "name": "COCOA EDITORIAL",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": true,
+        "badge": "VIBE",
+        "cardColorHex": "#BFA695",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/cover.webp",
+        "presetCount": 10,
+        "story": {
+          "vi": [
+            "Cocoa Editorial mang hơi thở tối giản và sang trọng với bảng màu nâu sữa, kem trầm và độ bão hòa tiết chế theo phong cách tạp chí thời trang.",
+            "Phù hợp hoàn hảo cho ảnh quán cà phê tối giản, thời trang thu đông, kiến trúc cổ điển và phong cách sống tinh tế."
+          ],
+          "en": [
+            "Cocoa Editorial brings warm espresso browns, creamy neutrals, and restrained saturation inspired by quiet-luxury fashion editorials.",
+            "Tailored for minimalist cafés, timeless wardrobe lookbooks, warm interiors, and understated lifestyle feeds."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/cocoa_editorial_v1.zip",
+          "sizeBytes": 1588101,
+          "sha256": "2d8b6e688c662239a07415c23cae02e3e8a7461eaf87ada50fb62bf945b49034"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/cover.webp",
+          "presets": [
+            {
+              "id": "cc_01",
+              "code": "#CC 01",
+              "name": "COCOA CREAM",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_01.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cc_02",
+              "code": "#CC 02",
+              "name": "ESPRESSO SILK",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_02.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cc_03",
+              "code": "#CC 03",
+              "name": "OAT LATTE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_03.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cc_04",
+              "code": "#CC 04",
+              "name": "OLD MONEY",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_04.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cc_05",
+              "code": "#CC 05",
+              "name": "WARM SUEDE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_05.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cc_06",
+              "code": "#CC 06",
+              "name": "MOCHA MATTE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_06.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cc_07",
+              "code": "#CC 07",
+              "name": "AUTUMN TWEED",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_07.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cc_08",
+              "code": "#CC 08",
+              "name": "MINIMAL STUDIO",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_08.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cc_09",
+              "code": "#CC 09",
+              "name": "TOASTED ALMOND",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_09.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "cc_10",
+              "code": "#CC 10",
+              "name": "QUIET LUXURY",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/luts/cc_10.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.1
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.12,
+                "fade": 0.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "night_neon_800t",
+        "code": "#NT",
+        "name": "NIGHT NEON 800T",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": true,
+        "badge": "VIBE",
+        "cardColorHex": "#6E85A1",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/cover.webp",
+        "presetCount": 10,
+        "story": {
+          "vi": [
+            "Night Neon 800T được tinh chỉnh riêng cho không gian thiếu sáng và phố đêm — đẩy sâu sắc xanh lạnh vùng tối làm nổi bật ánh đèn neon, bảng hiệu và ánh sáng sân khấu.",
+            "Lý tưởng cho ảnh phố mưa, concert, quán bar ánh đèn màu và chân dung đêm đầy kịch tính."
+          ],
+          "en": [
+            "Night Neon 800T is calibrated for low-light urban photography—anchoring shadows in cool cinema blues while letting neon signage and tungsten highlights glow.",
+            "Made for rainy streets, live concerts, vibrant night markets, and atmospheric after-hours portraits."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/night_neon_800t_v1.zip",
+          "sizeBytes": 1774185,
+          "sha256": "348f5cd046b363a629a5881614b62c871e2cd43ad65e16f378df600df30fd31a"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/cover.webp",
+          "presets": [
+            {
+              "id": "nt_01",
+              "code": "#NT 01",
+              "name": "TUNGSTEN 800T",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_01.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "nt_02",
+              "code": "#NT 02",
+              "name": "NEON CROSSWALK",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_02.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "nt_03",
+              "code": "#NT 03",
+              "name": "BLUE HOUR",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_03.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "nt_04",
+              "code": "#NT 04",
+              "name": "MIDNIGHT RAIN",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_04.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "nt_05",
+              "code": "#NT 05",
+              "name": "CYBER SIGNAGE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_05.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "nt_06",
+              "code": "#NT 06",
+              "name": "STAGE GLOW",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_06.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "nt_07",
+              "code": "#NT 07",
+              "name": "TEAL METRO",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_07.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "nt_08",
+              "code": "#NT 08",
+              "name": "AFTER HOURS",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_08.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "nt_09",
+              "code": "#NT 09",
+              "name": "SODIUM STREET",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_09.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "nt_10",
+              "code": "#NT 10",
+              "name": "LATE NIGHT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/luts/nt_10.png",
+              "defaultIntensity": 0.9,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.16
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.2,
+                "fade": 0.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "daily_vlog_01",
+        "code": "#VL",
+        "name": "DAILY VLOG 01",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "cardColorHex": "#B7CED8",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/cover.webp",
+        "presetCount": 10,
+        "story": {
+          "vi": [
+            "Daily Vlog 01 là bộ màu đa dụng hàng ngày với sắc độ trong trẻo, cân bằng sáng tự nhiên và giữ nguyên sự chân thật của làn da lẫn bối cảnh.",
+            "Chỉ cần một chạm để đồng bộ màu cho ảnh dạo phố, quán cà phê, nhật ký du lịch hay những khoảnh khắc đời thường tối giản."
+          ],
+          "en": [
+            "Daily Vlog 01 is an effortless everyday pack featuring clean daylight tones, balanced contrast, and true-to-life skin rendering.",
+            "Designed for one-tap consistency across street walks, café mornings, travel journals, and minimalist lifestyle moments."
+          ]
+        },
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/daily_vlog_01_v1.zip",
+          "sizeBytes": 1780772,
+          "sha256": "dea9188b282203f109f5343459c9bb0f14cf6154957bbf706d02774b8eb7cab6"
+        },
+        "preview": {
+          "sampleImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/cover.webp",
+          "presets": [
+            {
+              "id": "vl_01",
+              "code": "#VL 01",
+              "name": "MORNING WALK",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_01.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "vl_02",
+              "code": "#VL 02",
+              "name": "CLEAN DAYLIGHT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_02.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "vl_03",
+              "code": "#VL 03",
+              "name": "CAFE WINDOW",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_03.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "vl_04",
+              "code": "#VL 04",
+              "name": "CITY COMMUTE",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_04.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "vl_05",
+              "code": "#VL 05",
+              "name": "AIRY JOURNAL",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_05.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "vl_06",
+              "code": "#VL 06",
+              "name": "NATURAL SKIN",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_06.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "vl_07",
+              "code": "#VL 07",
+              "name": "WEEKEND TRIP",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_07.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "vl_08",
+              "code": "#VL 08",
+              "name": "OVERCAST SOFT",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_08.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "vl_09",
+              "code": "#VL 09",
+              "name": "GOLDEN STROLL",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_09.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
+                "fade": 0.0
+              }
+            },
+            {
+              "id": "vl_10",
+              "code": "#VL 10",
+              "name": "EVERYDAY PRO",
+              "lutUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/luts/vl_10.png",
+              "defaultIntensity": 0.85,
+              "adjustments": {
+                "exposure": 0.0,
+                "contrast": 0.0,
+                "saturation": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "vignette": 0.04
+              },
+              "toneCurves": {
+                "master": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "red": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "green": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ],
+                "blue": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    255,
+                    255
+                  ]
+                ]
+              },
+              "analog": {
+                "grain": 0.06,
                 "fade": 0.0
               }
             }

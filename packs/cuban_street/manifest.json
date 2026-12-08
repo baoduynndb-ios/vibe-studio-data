@@ -1,0 +1,638 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "pack": {
+      "id": "cuban_street",
+      "code": "#CB",
+      "name": "CUBAN STREET",
+      "packType": "lut",
+      "source": "downloaded",
+      "version": 1,
+      "badge": "VIBE",
+      "cardColorHex": "#C89B6E",
+      "coverFile": "cover.webp"
+    },
+    "presets": [
+      {
+        "id": "cb_01",
+        "code": "CB1",
+        "name": "HAVANA NEG",
+        "category": "natural",
+        "lutFile": "luts/cb_01.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cb_02",
+        "code": "CB2",
+        "name": "RICOH POSITIVE",
+        "category": "natural",
+        "lutFile": "luts/cb_02.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cb_03",
+        "code": "CB3",
+        "name": "SUNBAKED WALL",
+        "category": "vintage",
+        "lutFile": "luts/cb_03.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cb_04",
+        "code": "CB4",
+        "name": "STREET GRIT",
+        "category": "warm",
+        "lutFile": "luts/cb_04.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cb_05",
+        "code": "CB5",
+        "name": "CUBA 400",
+        "category": "warm",
+        "lutFile": "luts/cb_05.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cb_06",
+        "code": "CB6",
+        "name": "COPPER SHADOW",
+        "category": "natural",
+        "lutFile": "luts/cb_06.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cb_07",
+        "code": "CB7",
+        "name": "URBAN PUNCH",
+        "category": "warm",
+        "lutFile": "luts/cb_07.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cb_08",
+        "code": "CB8",
+        "name": "NOON CONTRAST",
+        "category": "warm",
+        "lutFile": "luts/cb_08.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cb_09",
+        "code": "CB9",
+        "name": "CINE BLOCK",
+        "category": "vintage",
+        "lutFile": "luts/cb_09.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cb_10",
+        "code": "CB10",
+        "name": "RAW SNAP",
+        "category": "vintage",
+        "lutFile": "luts/cb_10.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.12
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      }
+    ]
+  }
+}

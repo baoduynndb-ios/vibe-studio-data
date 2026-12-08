@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T02:20:56Z",
+    "updatedAt": "2026-12-08T04:16:27Z",
     "sectionTitle": {
       "vi": "Bộ màu nổi bật",
       "en": "Featured Packs"
@@ -36,6 +36,36 @@
         "isPro": false,
         "cardColorHex": "#C98A70",
         "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/cover.webp",
+        "presetCount": 10
+      },
+      {
+        "id": "cine_film_35",
+        "code": "#CF",
+        "name": "CINE FILM 35",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "badge": "VIBE",
+        "featuredOrder": 3,
+        "isActive": true,
+        "isPro": false,
+        "cardColorHex": "#D6B588",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/cover.webp",
+        "presetCount": 10
+      },
+      {
+        "id": "scenic_horizon",
+        "code": "#SH",
+        "name": "SCENIC HORIZON",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "badge": "VIBE",
+        "featuredOrder": 4,
+        "isActive": true,
+        "isPro": false,
+        "cardColorHex": "#8FB3C9",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/cover.webp",
         "presetCount": 10
       }
     ]

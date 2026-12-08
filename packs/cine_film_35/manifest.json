@@ -1,0 +1,638 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "pack": {
+      "id": "cine_film_35",
+      "code": "#CF",
+      "name": "CINE FILM 35",
+      "packType": "lut",
+      "source": "downloaded",
+      "version": 1,
+      "badge": "VIBE",
+      "cardColorHex": "#D6B588",
+      "coverFile": "cover.webp"
+    },
+    "presets": [
+      {
+        "id": "cf_01",
+        "code": "CF1",
+        "name": "PORTRAIT 400",
+        "category": "vintage",
+        "lutFile": "luts/cf_01.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cf_02",
+        "code": "CF2",
+        "name": "GOLD NEGATIVE",
+        "category": "vintage",
+        "lutFile": "luts/cf_02.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cf_03",
+        "code": "CF3",
+        "name": "CLASSIC CHROME",
+        "category": "vintage",
+        "lutFile": "luts/cf_03.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cf_04",
+        "code": "CF4",
+        "name": "SUPERIA HAZE",
+        "category": "vintage",
+        "lutFile": "luts/cf_04.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cf_05",
+        "code": "CF5",
+        "name": "ANALOG NOON",
+        "category": "vintage",
+        "lutFile": "luts/cf_05.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cf_06",
+        "code": "CF6",
+        "name": "SOFT GRAIN 200",
+        "category": "vintage",
+        "lutFile": "luts/cf_06.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cf_07",
+        "code": "CF7",
+        "name": "SUNDAY ROLL",
+        "category": "vintage",
+        "lutFile": "luts/cf_07.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cf_08",
+        "code": "CF8",
+        "name": "WARM EMULSION",
+        "category": "vintage",
+        "lutFile": "luts/cf_08.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cf_09",
+        "code": "CF9",
+        "name": "ARCHIVAL 35MM",
+        "category": "warm",
+        "lutFile": "luts/cf_09.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "cf_10",
+        "code": "CF10",
+        "name": "SUNSET STOCK",
+        "category": "vintage",
+        "lutFile": "luts/cf_10.png",
+        "defaultIntensity": 0.9,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.1
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.16,
+          "fade": 0.0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,638 @@
+{
+  "data": {
+    "schemaVersion": 1,
+    "pack": {
+      "id": "sunday_brunch",
+      "code": "#BR",
+      "name": "SUNDAY BRUNCH",
+      "packType": "lut",
+      "source": "downloaded",
+      "version": 1,
+      "badge": "VIBE",
+      "cardColorHex": "#E8C39E",
+      "coverFile": "cover.webp"
+    },
+    "presets": [
+      {
+        "id": "br_01",
+        "code": "BR1",
+        "name": "HONEY CROISSANT",
+        "category": "vintage",
+        "lutFile": "luts/br_01.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "br_02",
+        "code": "BR2",
+        "name": "GOLDEN PICNIC",
+        "category": "warm",
+        "lutFile": "luts/br_02.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "br_03",
+        "code": "BR3",
+        "name": "WARM ESPRESSO",
+        "category": "vintage",
+        "lutFile": "luts/br_03.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "br_04",
+        "code": "BR4",
+        "name": "PEACH SUNLIGHT",
+        "category": "vintage",
+        "lutFile": "luts/br_04.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "br_05",
+        "code": "BR5",
+        "name": "CITRUS TABLE",
+        "category": "vintage",
+        "lutFile": "luts/br_05.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "br_06",
+        "code": "BR6",
+        "name": "SWEET PASTRY",
+        "category": "vintage",
+        "lutFile": "luts/br_06.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "br_07",
+        "code": "BR7",
+        "name": "SUNNY PATIO",
+        "category": "vintage",
+        "lutFile": "luts/br_07.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "br_08",
+        "code": "BR8",
+        "name": "APRICOT GLOW",
+        "category": "warm",
+        "lutFile": "luts/br_08.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "br_09",
+        "code": "BR9",
+        "name": "FRESH BISTRO",
+        "category": "warm",
+        "lutFile": "luts/br_09.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      },
+      {
+        "id": "br_10",
+        "code": "BR10",
+        "name": "LATE BREAKFAST",
+        "category": "vintage",
+        "lutFile": "luts/br_10.png",
+        "defaultIntensity": 0.85,
+        "adjustments": {
+          "exposure": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "temperature": 0.0,
+          "tint": 0.0,
+          "vignette": 0.04
+        },
+        "toneCurves": {
+          "master": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "red": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "green": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ],
+          "blue": [
+            [
+              0,
+              0
+            ],
+            [
+              255,
+              255
+            ]
+          ]
+        },
+        "analog": {
+          "grain": 0.06,
+          "fade": 0.0
+        }
+      }
+    ]
+  }
+}

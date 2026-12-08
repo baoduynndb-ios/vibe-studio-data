@@ -1,7 +1,7 @@
 {
   "data": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T02:20:56Z",
+    "updatedAt": "2026-12-08T04:17:08Z",
     "packages": [
       {
         "id": "ivory_wedding",
@@ -53,6 +53,213 @@
           "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/hong_kong_1997/hong_kong_1997_v1.zip",
           "sizeBytes": 1975922,
           "sha256": "b873a9deefb8732e32cdf1c0cb2f4dea98b5955183b1442404e67052ec332237"
+        }
+      },
+      {
+        "id": "cine_film_35",
+        "code": "#CF",
+        "name": "CINE FILM 35",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 3,
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "moods": [
+          "vintage",
+          "warm"
+        ],
+        "cardColorHex": "#D6B588",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/cover.webp",
+        "presetCount": 10,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cine_film_35/cine_film_35_v1.zip",
+          "sizeBytes": 1595528,
+          "sha256": "42211841e6abd8dd859da5087bdd6ce0775605d9f6ab3fc759853c89a53b2cae"
+        }
+      },
+      {
+        "id": "scenic_horizon",
+        "code": "#SH",
+        "name": "SCENIC HORIZON",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 4,
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "moods": [
+          "vintage",
+          "cool",
+          "warm",
+          "natural"
+        ],
+        "cardColorHex": "#8FB3C9",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/cover.webp",
+        "presetCount": 10,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/scenic_horizon/scenic_horizon_v1.zip",
+          "sizeBytes": 1380427,
+          "sha256": "43eae0e7df7fe245171f1d9e03ddf15bf101e28435a0a44f583b92a30970342e"
+        }
+      },
+      {
+        "id": "sunday_brunch",
+        "code": "#BR",
+        "name": "SUNDAY BRUNCH",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 5,
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "moods": [
+          "vintage",
+          "warm"
+        ],
+        "cardColorHex": "#E8C39E",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/cover.webp",
+        "presetCount": 10,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/sunday_brunch/sunday_brunch_v1.zip",
+          "sizeBytes": 1269536,
+          "sha256": "45faa60c0df2522b1ca5fc00f17954ee0b48d860f6d592fb1cb07b1e02035316"
+        }
+      },
+      {
+        "id": "darkroom_mono",
+        "code": "#BW",
+        "name": "DARKROOM MONO",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 6,
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "moods": [
+          "bw"
+        ],
+        "cardColorHex": "#A7ADB5",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/cover.webp",
+        "presetCount": 10,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/darkroom_mono/darkroom_mono_v1.zip",
+          "sizeBytes": 586393,
+          "sha256": "a8da0ea312cd53f9e1981ec20bda874d4251c834f495c6f81152c2620b26dab4"
+        }
+      },
+      {
+        "id": "cuban_street",
+        "code": "#CB",
+        "name": "CUBAN STREET",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 7,
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "moods": [
+          "natural",
+          "vintage",
+          "warm"
+        ],
+        "cardColorHex": "#C89B6E",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/cover.webp",
+        "presetCount": 10,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cuban_street/cuban_street_v1.zip",
+          "sizeBytes": 1751709,
+          "sha256": "794ec319aada00cddc468af5e88ffcfa823a6f97c103b795bcee62844e72d418"
+        }
+      },
+      {
+        "id": "cocoa_editorial",
+        "code": "#CC",
+        "name": "COCOA EDITORIAL",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 8,
+        "isActive": true,
+        "isPro": true,
+        "badge": "VIBE",
+        "moods": [
+          "vintage",
+          "natural",
+          "warm"
+        ],
+        "cardColorHex": "#BFA695",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/cover.webp",
+        "presetCount": 10,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/cocoa_editorial/cocoa_editorial_v1.zip",
+          "sizeBytes": 1588101,
+          "sha256": "2d8b6e688c662239a07415c23cae02e3e8a7461eaf87ada50fb62bf945b49034"
+        }
+      },
+      {
+        "id": "night_neon_800t",
+        "code": "#NT",
+        "name": "NIGHT NEON 800T",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 9,
+        "isActive": true,
+        "isPro": true,
+        "badge": "VIBE",
+        "moods": [
+          "cool",
+          "warm",
+          "vintage",
+          "natural"
+        ],
+        "cardColorHex": "#6E85A1",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/cover.webp",
+        "presetCount": 10,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/night_neon_800t/night_neon_800t_v1.zip",
+          "sizeBytes": 1774185,
+          "sha256": "348f5cd046b363a629a5881614b62c871e2cd43ad65e16f378df600df30fd31a"
+        }
+      },
+      {
+        "id": "daily_vlog_01",
+        "code": "#VL",
+        "name": "DAILY VLOG 01",
+        "packType": "lut",
+        "version": 1,
+        "minAppVersion": "1.0.0",
+        "sortOrder": 10,
+        "isActive": true,
+        "isPro": false,
+        "badge": "VIBE",
+        "moods": [
+          "vintage",
+          "warm",
+          "natural",
+          "cool"
+        ],
+        "cardColorHex": "#B7CED8",
+        "coverImageUrl": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/cover.webp",
+        "presetCount": 10,
+        "download": {
+          "format": "zip",
+          "url": "https://raw.githubusercontent.com/baoduynndb-ios/vibe-studio-data/dev/packs/daily_vlog_01/daily_vlog_01_v1.zip",
+          "sizeBytes": 1780772,
+          "sha256": "dea9188b282203f109f5343459c9bb0f14cf6154957bbf706d02774b8eb7cab6"
         }
       }
     ]
